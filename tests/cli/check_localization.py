@@ -90,10 +90,11 @@ for key,count,file,location in format_calls:
 (ROOT/'.research/art-v3/localization-ast-audit.json').write_text(json.dumps({'format_calls':format_calls,'comparison_sources':comparisons,'ascii_display_assignments':ascii_display},ensure_ascii=False,indent=2))
 # DEV is an explicitly untranslated tester-only button. Players' identifiers,
 # fictional product names and technical IDs belong in data, not in user text.
-allowed_display={("src/client/game/DevPanel.luau","DEV")}
+# DEV badge is a developer tool; STOP is the international road-sign word.
+allowed_display={("src/client/game/DevPanel.luau","DEV"),("src/server/world/DrivingSchoolScene.luau","STOP")}
 unexpected=[(file,line,label) for file,line,label in ascii_display if (file,label) not in allowed_display]
 assert not unexpected,('Unlocalized literal in a runtime text property',unexpected)
-assert not any(len(row['source'])>1000for row in rows),'Technical JSON must not enter native entries'
+assert not any(len(row['source'])>1000 for row in rows),'Technical JSON must not enter native entries'
 assert not any(row['source']=='СР63'for row in rows),'Persisted document series must not be translated'
 constants=(ROOT/'src/shared/civic/DocumentConstants.luau').read_text()
 assert 'PassportSeries = "СР63"'in constants
