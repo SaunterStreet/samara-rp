@@ -231,7 +231,7 @@ function Dressing.apply(room: Model)
 		color: Color3,
 		material: Enum.Material
 	)
-		local tangent = Vector3.yAxis:Cross(normal).Unit
+		local tangent = Vector3.new(0, 1, 0):Cross(normal).Unit
 		for _, side in { -1, 1 } do
 			local centre = Vector3.new(part.Position.X, y, part.Position.Z)
 				+ normal * side * (thick / 2 + depth / 2)
@@ -308,7 +308,7 @@ function Dressing.apply(room: Model)
 		end
 		-- Casing around inner doorways: the header spans the opening.
 		if isHeader and bottom - floorTop > 5 then
-			local tangent = Vector3.yAxis:Cross(normal).Unit
+			local tangent = Vector3.new(0, 1, 0):Cross(normal).Unit
 			local height = bottom - floorTop
 			for _, side in { -1, 1 } do
 				local face = normal * side * (thick / 2 + 0.04)

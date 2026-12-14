@@ -453,23 +453,23 @@ function LiveMap.create(parent: Instance, player: Player): any
 		-- Place names only in open space. The icon remains available when another
 		-- translated name is wider at this zoom level.
 		for _, item in captions do
-			local low = item.center + Vector2.new(-item.width / 2, 15)
-			local high = low + Vector2.new(item.width, 18)
+			local captionLow = item.center + Vector2.new(-item.width / 2, 15)
+			local captionHigh = captionLow + Vector2.new(item.width, 18)
 			if
-				low.X < 0
-				or low.Y < 0
-				or high.X > plotSize.X
-				or high.Y > plotSize.Y - creditHeight - 2
+				captionLow.X < 0
+				or captionLow.Y < 0
+				or captionHigh.X > plotSize.X
+				or captionHigh.Y > plotSize.Y - creditHeight - 2
 			then
 				continue
 			end
 			local clearArea = true
 			for _, r in rectangles do
 				if
-					low.X < r.Max.X
-					and high.X > r.Min.X
-					and low.Y < r.Max.Y
-					and high.Y > r.Min.Y
+					captionLow.X < r.Max.X
+					and captionHigh.X > r.Min.X
+					and captionLow.Y < r.Max.Y
+					and captionHigh.Y > r.Min.Y
 				then
 					clearArea = false
 					break
@@ -479,7 +479,7 @@ function LiveMap.create(parent: Instance, player: Player): any
 				item.label.Size, item.label.Position =
 					UDim2.fromOffset(item.width, 18), UDim2.new(0.5, -item.width / 2, 1, 1)
 				item.label.Visible = true
-				table.insert(rectangles, Rect.new(low, high))
+				table.insert(rectangles, Rect.new(captionLow, captionHigh))
 			end
 		end
 		if goal then
