@@ -1,0 +1,108 @@
+{
+  "name": "RussianRoleplay",
+  "tree": {
+    "$className": "DataModel",
+    "Lighting": {
+      "$className": "Lighting",
+      "$properties": {
+        "LightingStyle": "Soft",
+        "GlobalShadows": true,
+        "PrioritizeLightingQuality": false
+      }
+    },
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "Shared": {
+        "$className": "Folder",
+        "$path": "src/shared"
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "Server": {
+        "$path": "src/server"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "Client": {
+          "$path": "src/client"
+        }
+      }
+    },
+    "TextChatService": {
+      "$className": "TextChatService",
+      "$ignoreUnknownInstances": true,
+      "$properties": {
+        "ChatVersion": "TextChatService",
+        "CreateDefaultCommands": true,
+        "CreateDefaultTextChannels": true
+      },
+      "ChatWindowConfiguration": {
+        "$className": "ChatWindowConfiguration",
+        "$properties": {
+          "Enabled": true,
+          "HorizontalAlignment": "Left",
+          "VerticalAlignment": "Top",
+          "WidthScale": 0.75,
+          "HeightScale": 0.75
+        }
+      },
+      "ChatInputBarConfiguration": {
+        "$className": "ChatInputBarConfiguration",
+        "$properties": {
+          "Enabled": true
+        }
+      }
+    },
+    "Workspace": {
+      "$className": "Workspace",
+      "$properties": {
+        "StreamingEnabled": true,
+        "StreamingMinRadius": 128,
+        "StreamingTargetRadius": 720,
+        "StreamOutBehavior": "Opportunistic",
+        "ModelStreamingBehavior": "Improved"
+      },
+      "$ignoreUnknownInstances": true
+    },
+    "ServerStorage": {
+      "$className": "ServerStorage",
+      "CreatorStoreTemplates": {
+        "$path": "assets/creator-store/templates.rbxmx"
+      },
+      "UploadedMeshTemplates": {
+        "$path": "assets/uploaded-mesh-templates.rbxmx"
+      },
+      "Interiors": {
+        "$path": "assets/interiors/templates.rbxmx",
+        "Detention": { "$path": "assets/interiors/detention.rbxm" }
+      },
+      "CivicPhoneModels": {
+        "$path": "assets/city-v2/cluster-phone-models.rbxm"
+      },
+      "InteriorArt": {
+        "$className": "Folder",
+        "$ignoreUnknownInstances": true
+      }
+    },
+    "LocalizationService": {
+      "$className": "LocalizationService",
+      "GameText": {
+        "$className": "LocalizationTable",
+        "$properties": {
+          "SourceLocaleId": "ru-ru"
+        }
+      }
+    }
+  },
+  "globIgnorePaths": [
+    "src/server/world/meshes",
+    "src/server/world/meshes/**",
+    "src/server/world/textures",
+    "src/server/world/textures/**",
+    "src/server/world/EditableMeshFallback.luau"
+  ]
+}

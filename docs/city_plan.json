@@ -1,0 +1,8385 @@
+{
+  "version": 2,
+  "date": "11.11.2026",
+  "title": "Samara RP · генплан v2 от реальных габаритов",
+  "grid_stud": 38,
+  "major_tile_stud": 76,
+  "meters_per_stud": 0.28,
+  "speed_stud_s": 99,
+  "walk_stud_s": 16,
+  "world": [
+    -6080,
+    -4560,
+    6080,
+    4560
+  ],
+  "core": [
+    -4560,
+    -2280,
+    4560,
+    2280
+  ],
+  "existing_terrain": [
+    -4500,
+    -2250,
+    4500,
+    2250
+  ],
+  "axes": {
+    "x": "восток",
+    "z": "юг",
+    "y": "вверх",
+    "ground_y": 0
+  },
+  "districts": [
+    {
+      "id": "private",
+      "title": "Частный сектор",
+      "rect": [
+        -4484,
+        -1520,
+        -3192,
+        1368
+      ],
+      "color": "#e5d4b5",
+      "phone_meshparts": 230,
+      "phone_triangles": 190000,
+      "pc_meshparts": 550
+    },
+    {
+      "id": "residential",
+      "title": "Спальные районы",
+      "rect": [
+        -3040,
+        -2280,
+        -304,
+        -608
+      ],
+      "color": "#ccdbca",
+      "phone_meshparts": 330,
+      "phone_triangles": 260000,
+      "pc_meshparts": 760
+    },
+    {
+      "id": "industrial",
+      "title": "Промзона и депо",
+      "rect": [
+        0,
+        -2280,
+        3040,
+        -608
+      ],
+      "color": "#c9ced5",
+      "phone_meshparts": 320,
+      "phone_triangles": 280000,
+      "pc_meshparts": 750
+    },
+    {
+      "id": "historic",
+      "title": "Исторический центр",
+      "rect": [
+        -1824,
+        -456,
+        0,
+        1368
+      ],
+      "color": "#ead3bd",
+      "phone_meshparts": 380,
+      "phone_triangles": 330000,
+      "pc_meshparts": 900
+    },
+    {
+      "id": "business",
+      "title": "Деловой район",
+      "rect": [
+        0,
+        -456,
+        1824,
+        1368
+      ],
+      "color": "#cddce9",
+      "phone_meshparts": 340,
+      "phone_triangles": 290000,
+      "pc_meshparts": 820
+    },
+    {
+      "id": "east",
+      "title": "Восточные кварталы",
+      "rect": [
+        1976,
+        -456,
+        4408,
+        1368
+      ],
+      "color": "#d7dfca",
+      "phone_meshparts": 310,
+      "phone_triangles": 250000,
+      "pc_meshparts": 720
+    },
+    {
+      "id": "park",
+      "title": "Струковский сад",
+      "rect": [
+        -3040,
+        -456,
+        -1976,
+        1368
+      ],
+      "color": "#bdd5b8",
+      "phone_meshparts": 200,
+      "phone_triangles": 170000,
+      "pc_meshparts": 460
+    },
+    {
+      "id": "village",
+      "title": "Красный Яр",
+      "rect": [
+        4180,
+        -3800,
+        5776,
+        -2432
+      ],
+      "color": "#e7d8b9",
+      "phone_meshparts": 230,
+      "phone_triangles": 190000,
+      "pc_meshparts": 540
+    },
+    {
+      "id": "dacha",
+      "title": "Дачи и огороды",
+      "rect": [
+        3116,
+        -4180,
+        4028,
+        -2508
+      ],
+      "color": "#ced8b3",
+      "phone_meshparts": 210,
+      "phone_triangles": 170000,
+      "pc_meshparts": 480
+    },
+    {
+      "id": "south",
+      "title": "Другой берег",
+      "rect": [
+        -4104,
+        3496,
+        4256,
+        4408
+      ],
+      "color": "#c8dbc6",
+      "phone_meshparts": 160,
+      "phone_triangles": 140000,
+      "pc_meshparts": 400
+    }
+  ],
+  "roads": [
+    {
+      "id": "A0",
+      "title": "Сквозной городской проспект",
+      "points": [
+        [
+          -4560,
+          -608
+        ],
+        [
+          4560,
+          -608
+        ]
+      ],
+      "kind": "R4",
+      "width": 76,
+      "reserve": 114,
+      "phase": 2
+    },
+    {
+      "id": "A1",
+      "title": "Волжский проспект",
+      "points": [
+        [
+          -4560,
+          1368
+        ],
+        [
+          4560,
+          1368
+        ]
+      ],
+      "kind": "R4",
+      "width": 76,
+      "reserve": 114,
+      "phase": 2
+    },
+    {
+      "id": "A2",
+      "title": "Северный обход",
+      "points": [
+        [
+          -4560,
+          -1672
+        ],
+        [
+          4560,
+          -1672
+        ]
+      ],
+      "kind": "R4",
+      "width": 76,
+      "reserve": 114,
+      "phase": 4
+    },
+    {
+      "id": "B0",
+      "title": "Западная связь",
+      "points": [
+        [
+          -1824,
+          -2280
+        ],
+        [
+          -1824,
+          1368
+        ]
+      ],
+      "kind": "R4",
+      "width": 76,
+      "reserve": 114,
+      "phase": 3
+    },
+    {
+      "id": "B1",
+      "title": "Деловая связь",
+      "points": [
+        [
+          0,
+          -2280
+        ],
+        [
+          0,
+          -608
+        ]
+      ],
+      "kind": "R4",
+      "width": 76,
+      "reserve": 114,
+      "phase": 2
+    },
+    {
+      "id": "B2",
+      "title": "Деповская связь",
+      "points": [
+        [
+          2280,
+          -2280
+        ],
+        [
+          2280,
+          608
+        ]
+      ],
+      "kind": "R4",
+      "width": 76,
+      "reserve": 114,
+      "phase": 4
+    },
+    {
+      "id": "BR",
+      "title": "Мост через Волгу",
+      "points": [
+        [
+          2280,
+          608
+        ],
+        [
+          2280,
+          4408
+        ]
+      ],
+      "kind": "R4",
+      "width": 76,
+      "reserve": 114,
+      "phase": 6
+    },
+    {
+      "id": "H1",
+      "title": "Трасса до Красного Яра",
+      "points": [
+        [
+          4560,
+          -608
+        ],
+        [
+          5700,
+          -608
+        ],
+        [
+          5700,
+          -2128
+        ],
+        [
+          4028,
+          -2128
+        ],
+        [
+          4028,
+          -2736
+        ],
+        [
+          4484,
+          -2736
+        ]
+      ],
+      "kind": "R4",
+      "width": 76,
+      "reserve": 114,
+      "phase": 5
+    },
+    {
+      "id": "S0",
+      "title": "Привокзальная улица",
+      "points": [
+        [
+          -1292,
+          152
+        ],
+        [
+          -190,
+          152
+        ]
+      ],
+      "kind": "R2",
+      "width": 38,
+      "reserve": 38,
+      "phase": 1,
+      "note": "Built. Physical edges -1311..-171; points are tile CENTRES, no extra end tile."
+    },
+    {
+      "id": "S2",
+      "title": "Площадь и набережная",
+      "points": [
+        [
+          -1368,
+          456
+        ],
+        [
+          -1368,
+          1368
+        ]
+      ],
+      "kind": "R2",
+      "width": 38,
+      "reserve": 76,
+      "phase": 2
+    },
+    {
+      "id": "S3",
+      "title": "Музейная связь",
+      "points": [
+        [
+          912,
+          912
+        ],
+        [
+          1824,
+          912
+        ]
+      ],
+      "kind": "R2",
+      "width": 38,
+      "reserve": 76,
+      "phase": 2
+    },
+    {
+      "id": "W0",
+      "title": "Частный сектор",
+      "points": [
+        [
+          -4256,
+          -1064
+        ],
+        [
+          -4256,
+          1064
+        ],
+        [
+          -3344,
+          1064
+        ],
+        [
+          -3344,
+          -1064
+        ]
+      ],
+      "kind": "R2",
+      "width": 38,
+      "reserve": 76,
+      "phase": 4
+    },
+    {
+      "id": "E0",
+      "title": "Восточный резерв",
+      "points": [
+        [
+          3344,
+          -456
+        ],
+        [
+          4408,
+          -456
+        ],
+        [
+          4408,
+          1064
+        ],
+        [
+          3344,
+          1064
+        ]
+      ],
+      "kind": "R2",
+      "width": 38,
+      "reserve": 76,
+      "phase": 5
+    },
+    {
+      "id": "D0",
+      "title": "Дачные улицы",
+      "points": [
+        [
+          3192,
+          -3876
+        ],
+        [
+          3876,
+          -3876
+        ],
+        [
+          3876,
+          -2812
+        ],
+        [
+          3192,
+          -2812
+        ]
+      ],
+      "kind": "R2",
+      "width": 38,
+      "reserve": 76,
+      "phase": 5
+    },
+    {
+      "id": "V0",
+      "title": "Посёлок",
+      "points": [
+        [
+          4332,
+          -3496
+        ],
+        [
+          5548,
+          -3496
+        ],
+        [
+          5548,
+          -2736
+        ],
+        [
+          4332,
+          -2736
+        ],
+        [
+          4332,
+          -3496
+        ]
+      ],
+      "kind": "R2",
+      "width": 38,
+      "reserve": 76,
+      "phase": 5
+    },
+    {
+      "id": "V1",
+      "title": "Подъезд к посёлку",
+      "points": [
+        [
+          4484,
+          -2432
+        ],
+        [
+          4484,
+          -2736
+        ]
+      ],
+      "kind": "R2",
+      "width": 38,
+      "reserve": 76,
+      "phase": 5
+    },
+    {
+      "id": "SOUTH",
+      "title": "Съезд к другому берегу",
+      "points": [
+        [
+          2280,
+          3952
+        ],
+        [
+          -3040,
+          3952
+        ]
+      ],
+      "kind": "R2",
+      "width": 38,
+      "reserve": 76,
+      "phase": 6
+    },
+    {
+      "id": "LU1",
+      "title": "Вокзал · центр",
+      "points": [
+        [
+          -1520,
+          -456
+        ],
+        [
+          -304,
+          -456
+        ],
+        [
+          -304,
+          456
+        ],
+        [
+          -1520,
+          456
+        ],
+        [
+          -1520,
+          -456
+        ]
+      ],
+      "kind": "R2",
+      "width": 38,
+      "reserve": 38,
+      "phase": 1,
+      "note": "Built outer frame, total width 38 = asphalt 24 + sidewalks 7+7. Do not move."
+    },
+    {
+      "id": "LU2",
+      "title": "Жилые кварталы",
+      "points": [
+        [
+          -2736,
+          -1368
+        ],
+        [
+          -1520,
+          -1368
+        ],
+        [
+          -1520,
+          -456
+        ],
+        [
+          -2736,
+          -456
+        ],
+        [
+          -2736,
+          -1368
+        ]
+      ],
+      "kind": "R2",
+      "width": 38,
+      "reserve": 76,
+      "phase": 3
+    },
+    {
+      "id": "LU3",
+      "title": "Деловой район",
+      "points": [
+        [
+          -304,
+          -456
+        ],
+        [
+          912,
+          -456
+        ],
+        [
+          912,
+          456
+        ],
+        [
+          -304,
+          456
+        ],
+        [
+          -304,
+          -456
+        ]
+      ],
+      "kind": "R2",
+      "width": 38,
+      "reserve": 76,
+      "phase": 2
+    },
+    {
+      "id": "LU4",
+      "title": "Промзона",
+      "points": [
+        [
+          912,
+          -1368
+        ],
+        [
+          2128,
+          -1368
+        ],
+        [
+          2128,
+          -456
+        ],
+        [
+          912,
+          -456
+        ],
+        [
+          912,
+          -1368
+        ]
+      ],
+      "kind": "R2",
+      "width": 38,
+      "reserve": 76,
+      "phase": 4
+    },
+    {
+      "id": "LU5",
+      "title": "Восточные кварталы",
+      "points": [
+        [
+          2128,
+          -456
+        ],
+        [
+          3344,
+          -456
+        ],
+        [
+          3344,
+          456
+        ],
+        [
+          2128,
+          456
+        ],
+        [
+          2128,
+          -456
+        ]
+      ],
+      "kind": "R2",
+      "width": 38,
+      "reserve": 76,
+      "phase": 5
+    },
+    {
+      "id": "LU6",
+      "title": "Частный сектор",
+      "points": [
+        [
+          -3952,
+          -456
+        ],
+        [
+          -2736,
+          -456
+        ],
+        [
+          -2736,
+          456
+        ],
+        [
+          -3952,
+          456
+        ],
+        [
+          -3952,
+          -456
+        ]
+      ],
+      "kind": "R2",
+      "width": 38,
+      "reserve": 76,
+      "phase": 4
+    },
+    {
+      "id": "LU7",
+      "title": "Музей · больница",
+      "points": [
+        [
+          912,
+          456
+        ],
+        [
+          2128,
+          456
+        ],
+        [
+          2128,
+          1368
+        ],
+        [
+          912,
+          1368
+        ],
+        [
+          912,
+          456
+        ]
+      ],
+      "kind": "R2",
+      "width": 38,
+      "reserve": 76,
+      "phase": 3
+    },
+    {
+      "id": "LU8",
+      "title": "Площадь · опера",
+      "points": [
+        [
+          -1520,
+          456
+        ],
+        [
+          -304,
+          456
+        ],
+        [
+          -304,
+          1368
+        ],
+        [
+          -1520,
+          1368
+        ],
+        [
+          -1520,
+          456
+        ]
+      ],
+      "kind": "R2",
+      "width": 38,
+      "reserve": 76,
+      "phase": 2
+    },
+    {
+      "id": "LU9",
+      "title": "Мэрия · набережная",
+      "points": [
+        [
+          -304,
+          456
+        ],
+        [
+          912,
+          456
+        ],
+        [
+          912,
+          1368
+        ],
+        [
+          -304,
+          1368
+        ],
+        [
+          -304,
+          456
+        ]
+      ],
+      "kind": "R2",
+      "width": 38,
+      "reserve": 76,
+      "phase": 3
+    },
+    {
+      "id": "S4",
+      "title": "Выезд привокзального блока",
+      "points": [
+        [
+          -304,
+          -608
+        ],
+        [
+          -304,
+          -456
+        ]
+      ],
+      "kind": "R2",
+      "width": 38,
+      "reserve": 76,
+      "phase": 2
+    },
+    {
+      "id": "D1",
+      "title": "Подъезд к дачам",
+      "points": [
+        [
+          3876,
+          -2812
+        ],
+        [
+          4028,
+          -2812
+        ],
+        [
+          4028,
+          -2736
+        ]
+      ],
+      "kind": "R2",
+      "width": 38,
+      "reserve": 76,
+      "phase": 5
+    }
+  ],
+  "water": [
+    {
+      "id": "volga",
+      "title": "Волга",
+      "rect": [
+        -5928,
+        1520,
+        5928,
+        3344
+      ],
+      "surface_y": -4,
+      "bed_y": -44,
+      "shore_bed_y": -12,
+      "kind": "river"
+    },
+    {
+      "id": "pond",
+      "title": "Пруд Струковского сада",
+      "rect": [
+        -2660,
+        684,
+        -2280,
+        1064
+      ],
+      "surface_y": -4,
+      "bed_y": -12,
+      "shore_bed_y": -8,
+      "kind": "pond"
+    }
+  ],
+  "plots": [
+    {
+      "id": "ST",
+      "title": "Вокзал и паспорт",
+      "rect": [
+        -1050,
+        -380,
+        -470,
+        -152
+      ],
+      "district": "historic",
+      "phase": 1,
+      "models": [
+        "Vokzal_Samara"
+      ],
+      "note": "Built station fixed at -1030..-490 / -342..-152. North 38-stud strip -380..-342 reserved for future station track; no imported geometry changed.",
+      "kind": "building",
+      "measured_models": [
+        {
+          "palette": "Vokzal_Samara",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -270,
+            -95,
+            270,
+            95
+          ],
+          "dimensions_stud_y_up": [
+            540,
+            360.0,
+            190
+          ],
+          "triangles": 16184,
+          "parts": 38,
+          "fbx_sha256": "04d282dfd218675fe5dc800f9758360dc20a283d4be32c6c909358c27fb0556c"
+        }
+      ]
+    },
+    {
+      "id": "BN",
+      "title": "Сбор",
+      "rect": [
+        -967.0,
+        171,
+        -879.0,
+        279.5
+      ],
+      "district": "historic",
+      "phase": 1,
+      "models": [
+        "Center_Bank"
+      ],
+      "note": "",
+      "kind": "building",
+      "measured_models": [
+        {
+          "palette": "Center_Bank",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -43.55,
+            -36.65,
+            43.55,
+            39.507
+          ],
+          "dimensions_stud_y_up": [
+            87.1,
+            29.012,
+            76.157
+          ],
+          "triangles": 14510,
+          "parts": 63,
+          "fbx_sha256": "d5f28df5ad6a27c824bd194473749d771000303d9b1bd790172090a2febea25a"
+        }
+      ],
+      "program": {
+        "building_count": 1,
+        "rear_yard_depth_stud": 30,
+        "street_setback_stud": 2,
+        "note": "Shared rear access and courtyard, not an extra 38-stud gap around every building."
+      }
+    },
+    {
+      "id": "PH",
+      "title": "Связист",
+      "rect": [
+        -1060.0,
+        171,
+        -968.5,
+        254.0
+      ],
+      "district": "historic",
+      "phase": 1,
+      "models": [
+        "Center_Merchant_Brick"
+      ],
+      "note": "",
+      "kind": "building",
+      "measured_models": [
+        {
+          "palette": "Center_Merchant_Brick",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -45.738,
+            -24.009,
+            45.738,
+            26.866
+          ],
+          "dimensions_stud_y_up": [
+            91.477,
+            32.842,
+            50.876
+          ],
+          "triangles": 14584,
+          "parts": 40,
+          "fbx_sha256": "ae87f01fc243db98a15d182fbab7874ad12ce2d44c01fa4bcbe9fdbdca6ef5a8"
+        }
+      ],
+      "program": {
+        "building_count": 1,
+        "rear_yard_depth_stud": 30,
+        "street_setback_stud": 2,
+        "note": "Shared rear access and courtyard, not an extra 38-stud gap around every building."
+      }
+    },
+    {
+      "id": "CU",
+      "title": "Дудо Пицца",
+      "rect": [
+        -877.5,
+        171,
+        -793.0,
+        252.0
+      ],
+      "district": "historic",
+      "phase": 1,
+      "models": [
+        "DudoPizza"
+      ],
+      "note": "",
+      "kind": "building",
+      "measured_models": [
+        {
+          "palette": "DudoPizza",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -42.0,
+            -24.5,
+            42.0,
+            24.5
+          ],
+          "dimensions_stud_y_up": [
+            84.0,
+            23.214,
+            49.0
+          ],
+          "triangles": 1094,
+          "parts": 30,
+          "fbx_sha256": "65a74e75511be7717898bcf3f22178f5f5388d71a77edb091a76d63b7a24e482"
+        }
+      ],
+      "program": {
+        "building_count": 1,
+        "rear_yard_depth_stud": 30,
+        "street_setback_stud": 2,
+        "note": "Shared rear access and courtyard, not an extra 38-stud gap around every building."
+      }
+    },
+    {
+      "id": "FW",
+      "title": "Учебный цех",
+      "rect": [
+        -791.5,
+        171,
+        -746.5,
+        240.5
+      ],
+      "district": "historic",
+      "phase": 1,
+      "models": [
+        "Factory_Workshop"
+      ],
+      "note": "",
+      "kind": "building",
+      "measured_models": [
+        {
+          "palette": "Factory_Workshop",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -22.375,
+            -18.75,
+            22.375,
+            18.75
+          ],
+          "dimensions_stud_y_up": [
+            44.75,
+            24.446,
+            37.5
+          ],
+          "triangles": 21363,
+          "parts": 33,
+          "fbx_sha256": "b7d19d3d115b304a4baf60c451b19e45f26c1d593e2de45ab9c921bfd5516aed"
+        }
+      ],
+      "program": {
+        "building_count": 1,
+        "rear_yard_depth_stud": 30,
+        "street_setback_stud": 2,
+        "note": "Shared rear access and courtyard, not an extra 38-stud gap around every building."
+      }
+    },
+    {
+      "id": "DO",
+      "title": "Общежитие",
+      "rect": [
+        -745.0,
+        171,
+        -711.5,
+        255.5
+      ],
+      "district": "historic",
+      "phase": 1,
+      "models": [
+        "khrushchevka-small"
+      ],
+      "note": "",
+      "kind": "building",
+      "measured_models": [
+        {
+          "palette": "khrushchevka-small",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -16.339,
+            -24.417,
+            16.339,
+            27.893
+          ],
+          "dimensions_stud_y_up": [
+            32.679,
+            27.983,
+            52.311
+          ],
+          "triangles": 5761,
+          "parts": 30,
+          "fbx_sha256": "84d914d35724c04b30bfba5f5296b71fab7ef50ba89ce5402bd0f32c743ac194"
+        }
+      ],
+      "program": {
+        "building_count": 1,
+        "rear_yard_depth_stud": 30,
+        "street_setback_stud": 2,
+        "note": "Shared rear access and courtyard, not an extra 38-stud gap around every building."
+      }
+    },
+    {
+      "id": "SQ",
+      "title": "Площадь Куйбышева",
+      "rect": [
+        -1292,
+        684,
+        -532,
+        1216
+      ],
+      "district": "historic",
+      "phase": 2,
+      "models": [],
+      "note": "Только покрытие и временные объекты события; проезд вокруг.",
+      "kind": "outdoor"
+    },
+    {
+      "id": "OP",
+      "title": "Опера",
+      "rect": [
+        -228,
+        988,
+        228,
+        1292
+      ],
+      "district": "historic",
+      "phase": 2,
+      "models": [
+        "KuibyshevOpera"
+      ],
+      "note": "",
+      "kind": "building",
+      "measurement_status": "No canonical FBX for procedural/native landmark; reserved envelope retained, not called verified."
+    },
+    {
+      "id": "SO",
+      "title": "Союз и музей",
+      "rect": [
+        1064,
+        532,
+        1444,
+        836
+      ],
+      "district": "business",
+      "phase": 2,
+      "models": [
+        "SoyuzMuseum"
+      ],
+      "note": "",
+      "kind": "building",
+      "measurement_status": "No canonical FBX for procedural/native landmark; reserved envelope retained, not called verified."
+    },
+    {
+      "id": "MQ",
+      "title": "Мэрия / ЦОН",
+      "rect": [
+        -228,
+        -13.0,
+        -116.5,
+        89.5
+      ],
+      "district": "business",
+      "phase": 3,
+      "models": [
+        "Center_Bank"
+      ],
+      "note": "",
+      "kind": "building",
+      "v1_envelope": [
+        -228,
+        -38,
+        152,
+        114
+      ],
+      "measured_models": [
+        {
+          "palette": "Center_Bank",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -43.55,
+            -36.65,
+            43.55,
+            39.507
+          ],
+          "dimensions_stud_y_up": [
+            87.1,
+            29.012,
+            76.157
+          ],
+          "triangles": 14510,
+          "parts": 63,
+          "fbx_sha256": "d5f28df5ad6a27c824bd194473749d771000303d9b1bd790172090a2febea25a"
+        }
+      ],
+      "program": {
+        "building_count": 1,
+        "columns": 1,
+        "rows": 1,
+        "largest_footprint_stud": [
+          87.1,
+          76.157
+        ],
+        "quarter_turn_deg": 0,
+        "between_houses_stud": 12,
+        "rear_yard_stud": 24,
+        "frontage_edge": "west",
+        "nearest_road": "LU1",
+        "yard_or_forecourt": "shared internal yard/parking; unused v1 envelope becomes landscape/infill reserve",
+        "note": "Outer future road skeleton retained; local frontage lanes below bring compact parcels to street."
+      },
+      "access": {
+        "to_road": "LU1",
+        "from": [
+          -172.25,
+          38.25
+        ],
+        "needs_frontage_lane": true,
+        "native_built": false
+      }
+    },
+    {
+      "id": "RD",
+      "title": "Городское радио",
+      "rect": [
+        -228,
+        790.0,
+        -105.0,
+        882.5
+      ],
+      "district": "business",
+      "phase": 5,
+      "models": [
+        "Center_Merchant_Corner"
+      ],
+      "note": "",
+      "kind": "building",
+      "v1_envelope": [
+        -228,
+        684,
+        152,
+        988
+      ],
+      "measured_models": [
+        {
+          "palette": "Center_Merchant_Corner",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -49.5,
+            -31.5,
+            49.5,
+            35.0
+          ],
+          "dimensions_stud_y_up": [
+            99.0,
+            58.4,
+            66.5
+          ],
+          "triangles": 5018,
+          "parts": 30,
+          "fbx_sha256": "42a2aa392dd01c62fe3d95a2f4073bfe84b2c235c761384df955a57b06593a17"
+        }
+      ],
+      "program": {
+        "building_count": 1,
+        "columns": 1,
+        "rows": 1,
+        "largest_footprint_stud": [
+          99.0,
+          66.5
+        ],
+        "quarter_turn_deg": 0,
+        "between_houses_stud": 12,
+        "rear_yard_stud": 24,
+        "frontage_edge": "west",
+        "nearest_road": "LU8",
+        "yard_or_forecourt": "shared internal yard/parking; unused v1 envelope becomes landscape/infill reserve",
+        "note": "Outer future road skeleton retained; local frontage lanes below bring compact parcels to street."
+      },
+      "access": {
+        "to_road": "LU8",
+        "from": [
+          -166.5,
+          836.25
+        ],
+        "needs_frontage_lane": true,
+        "native_built": false
+      }
+    },
+    {
+      "id": "DS",
+      "title": "Автошкола и площадка",
+      "rect": [
+        212.0,
+        -380,
+        472.0,
+        -180.0
+      ],
+      "district": "business",
+      "phase": 2,
+      "models": [
+        "Center_Police"
+      ],
+      "note": "",
+      "kind": "building",
+      "v1_envelope": [
+        152,
+        -380,
+        532,
+        -76
+      ],
+      "measured_models": [
+        {
+          "palette": "Center_Police",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -58.286,
+            -31.335,
+            58.286,
+            34.192
+          ],
+          "dimensions_stud_y_up": [
+            116.572,
+            45.455,
+            65.528
+          ],
+          "triangles": 23316,
+          "parts": 59,
+          "fbx_sha256": "042639c2d1361f7a2efa42a79f66cbbc9e0d8cb46f7cd69be35e1d6665194d61"
+        }
+      ],
+      "program": {
+        "building_count": 1,
+        "columns": 1,
+        "rows": 1,
+        "largest_footprint_stud": [
+          116.572,
+          65.528
+        ],
+        "quarter_turn_deg": 0,
+        "between_houses_stud": 12,
+        "rear_yard_stud": 40,
+        "frontage_edge": "north",
+        "nearest_road": "LU3",
+        "yard_or_forecourt": "shared internal yard/parking; unused v1 envelope becomes landscape/infill reserve",
+        "note": "Outer future road skeleton retained; local frontage lanes below bring compact parcels to street."
+      },
+      "access": {
+        "to_road": "LU3",
+        "from": [
+          342.0,
+          -280.0
+        ],
+        "needs_frontage_lane": true,
+        "native_built": false
+      }
+    },
+    {
+      "id": "DL",
+      "title": "Автосалон",
+      "rect": [
+        364.0,
+        233.0,
+        548.0,
+        380.0
+      ],
+      "district": "business",
+      "phase": 2,
+      "models": [
+        "car-showroom"
+      ],
+      "note": "",
+      "kind": "building",
+      "v1_envelope": [
+        152,
+        76,
+        760,
+        380
+      ],
+      "measured_models": [
+        {
+          "palette": "car-showroom",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -70.0,
+            -38.0,
+            90.0,
+            83.0
+          ],
+          "dimensions_stud_y_up": [
+            160.0,
+            40.36,
+            121.0
+          ],
+          "triangles": 982,
+          "parts": 38,
+          "fbx_sha256": "f5f571ae9c7435ed67b376eac4881efec57cc5f7574517e5940fc2dbcec18687"
+        }
+      ],
+      "program": {
+        "building_count": 1,
+        "columns": 1,
+        "rows": 1,
+        "largest_footprint_stud": [
+          160.0,
+          121.0
+        ],
+        "quarter_turn_deg": 0,
+        "between_houses_stud": 12,
+        "rear_yard_stud": 24,
+        "frontage_edge": "south",
+        "nearest_road": "LU3",
+        "yard_or_forecourt": "shared internal yard/parking; unused v1 envelope becomes landscape/infill reserve",
+        "note": "Outer future road skeleton retained; local frontage lanes below bring compact parcels to street."
+      },
+      "access": {
+        "to_road": "LU3",
+        "from": [
+          456.0,
+          306.5
+        ],
+        "needs_frontage_lane": true,
+        "native_built": false
+      }
+    },
+    {
+      "id": "TU",
+      "title": "Тюнинг-ателье",
+      "rect": [
+        783.0,
+        -264.0,
+        836.0,
+        -192.5
+      ],
+      "district": "business",
+      "phase": 3,
+      "models": [
+        "Night_metal_garage"
+      ],
+      "note": "",
+      "kind": "building",
+      "v1_envelope": [
+        608,
+        -380,
+        836,
+        -76
+      ],
+      "measured_models": [
+        {
+          "palette": "Night_metal_garage",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -14.401,
+            -22.521,
+            14.401,
+            22.521
+          ],
+          "dimensions_stud_y_up": [
+            28.802,
+            13.197,
+            45.043
+          ],
+          "triangles": 18768,
+          "parts": 11,
+          "fbx_sha256": "991ace52138a4c17fc02fe9ef8827e19e5eb99e933c911ce734f1397fb536819"
+        }
+      ],
+      "program": {
+        "building_count": 1,
+        "columns": 1,
+        "rows": 1,
+        "largest_footprint_stud": [
+          28.802,
+          45.043
+        ],
+        "quarter_turn_deg": 0,
+        "between_houses_stud": 12,
+        "rear_yard_stud": 24,
+        "frontage_edge": "east",
+        "nearest_road": "LU3",
+        "yard_or_forecourt": "shared internal yard/parking; unused v1 envelope becomes landscape/infill reserve",
+        "note": "Outer future road skeleton retained; local frontage lanes below bring compact parcels to street."
+      },
+      "access": {
+        "to_road": "LU3",
+        "from": [
+          809.5,
+          -228.25
+        ],
+        "needs_frontage_lane": true,
+        "native_built": false
+      }
+    },
+    {
+      "id": "DP",
+      "title": "ДПС",
+      "rect": [
+        461.5,
+        570,
+        602.5,
+        662.0
+      ],
+      "district": "business",
+      "phase": 3,
+      "models": [
+        "Center_Police"
+      ],
+      "note": "",
+      "kind": "building",
+      "v1_envelope": [
+        304,
+        570,
+        760,
+        912
+      ],
+      "measured_models": [
+        {
+          "palette": "Center_Police",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -58.286,
+            -31.335,
+            58.286,
+            34.192
+          ],
+          "dimensions_stud_y_up": [
+            116.572,
+            45.455,
+            65.528
+          ],
+          "triangles": 23316,
+          "parts": 59,
+          "fbx_sha256": "042639c2d1361f7a2efa42a79f66cbbc9e0d8cb46f7cd69be35e1d6665194d61"
+        }
+      ],
+      "program": {
+        "building_count": 1,
+        "columns": 1,
+        "rows": 1,
+        "largest_footprint_stud": [
+          116.572,
+          65.528
+        ],
+        "quarter_turn_deg": 0,
+        "between_houses_stud": 12,
+        "rear_yard_stud": 24,
+        "frontage_edge": "north",
+        "nearest_road": "LU3",
+        "yard_or_forecourt": "shared internal yard/parking; unused v1 envelope becomes landscape/infill reserve",
+        "note": "Outer future road skeleton retained; local frontage lanes below bring compact parcels to street."
+      },
+      "access": {
+        "to_road": "LU3",
+        "from": [
+          532.0,
+          616.0
+        ],
+        "needs_frontage_lane": true,
+        "native_built": false
+      }
+    },
+    {
+      "id": "HO",
+      "title": "Больница и скорая",
+      "rect": [
+        1277.5,
+        1186.5,
+        1458.5,
+        1292.0
+      ],
+      "district": "business",
+      "phase": 3,
+      "models": [
+        "Center_Hospital"
+      ],
+      "note": "",
+      "kind": "building",
+      "v1_envelope": [
+        1064,
+        988,
+        1672,
+        1292
+      ],
+      "measured_models": [
+        {
+          "palette": "Center_Hospital",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -78.413,
+            -38.096,
+            78.413,
+            40.953
+          ],
+          "dimensions_stud_y_up": [
+            156.827,
+            53.654,
+            79.049
+          ],
+          "triangles": 30209,
+          "parts": 64,
+          "fbx_sha256": "fcac98cc8387d559842572185a20d451f475a3c7ee26381b9f0dc53dbd0cd072"
+        }
+      ],
+      "program": {
+        "building_count": 1,
+        "columns": 1,
+        "rows": 1,
+        "largest_footprint_stud": [
+          156.827,
+          79.049
+        ],
+        "quarter_turn_deg": 0,
+        "between_houses_stud": 12,
+        "rear_yard_stud": 24,
+        "frontage_edge": "south",
+        "nearest_road": "A1",
+        "yard_or_forecourt": "shared internal yard/parking; unused v1 envelope becomes landscape/infill reserve",
+        "note": "Outer future road skeleton retained; local frontage lanes below bring compact parcels to street."
+      },
+      "access": {
+        "to_road": "A1",
+        "from": [
+          1368.0,
+          1239.25
+        ],
+        "needs_frontage_lane": true,
+        "native_built": false
+      }
+    },
+    {
+      "id": "FI",
+      "title": "Пожарная часть",
+      "rect": [
+        1105.5,
+        -1292,
+        1174.5,
+        -1228.5
+      ],
+      "district": "industrial",
+      "phase": 4,
+      "models": [
+        "Factory_Workshop"
+      ],
+      "note": "",
+      "kind": "building",
+      "v1_envelope": [
+        988,
+        -1292,
+        1292,
+        -988
+      ],
+      "measured_models": [
+        {
+          "palette": "Factory_Workshop",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -22.375,
+            -18.75,
+            22.375,
+            18.75
+          ],
+          "dimensions_stud_y_up": [
+            44.75,
+            24.446,
+            37.5
+          ],
+          "triangles": 21363,
+          "parts": 33,
+          "fbx_sha256": "b7d19d3d115b304a4baf60c451b19e45f26c1d593e2de45ab9c921bfd5516aed"
+        }
+      ],
+      "program": {
+        "building_count": 1,
+        "columns": 1,
+        "rows": 1,
+        "largest_footprint_stud": [
+          44.75,
+          37.5
+        ],
+        "quarter_turn_deg": 0,
+        "between_houses_stud": 12,
+        "rear_yard_stud": 24,
+        "frontage_edge": "north",
+        "nearest_road": "LU4",
+        "yard_or_forecourt": "shared internal yard/parking; unused v1 envelope becomes landscape/infill reserve",
+        "note": "Outer future road skeleton retained; local frontage lanes below bring compact parcels to street."
+      },
+      "access": {
+        "to_road": "LU4",
+        "from": [
+          1140.0,
+          -1260.25
+        ],
+        "needs_frontage_lane": true,
+        "native_built": false
+      }
+    },
+    {
+      "id": "TX",
+      "title": "Таксопарк",
+      "rect": [
+        -66.0,
+        -380,
+        -9.5,
+        -339.0
+      ],
+      "district": "business",
+      "phase": 2,
+      "models": [
+        "Night_site_cabin"
+      ],
+      "note": "",
+      "kind": "building",
+      "v1_envelope": [
+        -228,
+        -380,
+        152,
+        -76
+      ],
+      "measured_models": [
+        {
+          "palette": "Night_site_cabin",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -16.004,
+            -7.456,
+            16.004,
+            7.456
+          ],
+          "dimensions_stud_y_up": [
+            32.008,
+            11.357,
+            14.912
+          ],
+          "triangles": 17526,
+          "parts": 16,
+          "fbx_sha256": "68a4ad8950b9cdce5e0fe9092a20a404fc2f760c092d7965403332cfb8b68cdf"
+        }
+      ],
+      "program": {
+        "building_count": 1,
+        "columns": 1,
+        "rows": 1,
+        "largest_footprint_stud": [
+          32.008,
+          14.912
+        ],
+        "quarter_turn_deg": 0,
+        "between_houses_stud": 12,
+        "rear_yard_stud": 24,
+        "frontage_edge": "north",
+        "nearest_road": "LU3",
+        "yard_or_forecourt": "shared internal yard/parking; unused v1 envelope becomes landscape/infill reserve",
+        "note": "Outer future road skeleton retained; local frontage lanes below bring compact parcels to street."
+      },
+      "access": {
+        "to_road": "LU3",
+        "from": [
+          -37.75,
+          -359.5
+        ],
+        "needs_frontage_lane": true,
+        "native_built": false
+      }
+    },
+    {
+      "id": "ME",
+      "title": "СТО механика",
+      "rect": [
+        1493.5,
+        -380,
+        1546.5,
+        -308.5
+      ],
+      "district": "business",
+      "phase": 3,
+      "models": [
+        "Night_metal_garage"
+      ],
+      "note": "",
+      "kind": "building",
+      "v1_envelope": [
+        1368,
+        -380,
+        1672,
+        -76
+      ],
+      "measured_models": [
+        {
+          "palette": "Night_metal_garage",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -14.401,
+            -22.521,
+            14.401,
+            22.521
+          ],
+          "dimensions_stud_y_up": [
+            28.802,
+            13.197,
+            45.043
+          ],
+          "triangles": 18768,
+          "parts": 11,
+          "fbx_sha256": "991ace52138a4c17fc02fe9ef8827e19e5eb99e933c911ce734f1397fb536819"
+        }
+      ],
+      "program": {
+        "building_count": 1,
+        "columns": 1,
+        "rows": 1,
+        "largest_footprint_stud": [
+          28.802,
+          45.043
+        ],
+        "quarter_turn_deg": 0,
+        "between_houses_stud": 12,
+        "rear_yard_stud": 24,
+        "frontage_edge": "north",
+        "nearest_road": "LU4",
+        "yard_or_forecourt": "shared internal yard/parking; unused v1 envelope becomes landscape/infill reserve",
+        "note": "Outer future road skeleton retained; local frontage lanes below bring compact parcels to street."
+      },
+      "access": {
+        "to_road": "LU4",
+        "from": [
+          1520.0,
+          -344.25
+        ],
+        "needs_frontage_lane": true,
+        "native_built": false
+      }
+    },
+    {
+      "id": "CA",
+      "title": "Кафе у набережной",
+      "rect": [
+        523.0,
+        1197.0,
+        617.0,
+        1292.0
+      ],
+      "district": "business",
+      "phase": 2,
+      "models": [
+        "Center_Cafe_Terrace"
+      ],
+      "note": "",
+      "kind": "building",
+      "v1_envelope": [
+        380,
+        1026,
+        760,
+        1292
+      ],
+      "measured_models": [
+        {
+          "palette": "Center_Cafe_Terrace",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -34.982,
+            -34.264,
+            34.982,
+            34.264
+          ],
+          "dimensions_stud_y_up": [
+            69.965,
+            19.825,
+            68.528
+          ],
+          "triangles": 4643,
+          "parts": 23,
+          "fbx_sha256": "bbccd40e1ef0296e5add2880ac6ed822b81c84c46f3eae9f389a310e10c3539d"
+        }
+      ],
+      "program": {
+        "building_count": 1,
+        "columns": 1,
+        "rows": 1,
+        "largest_footprint_stud": [
+          69.965,
+          68.528
+        ],
+        "quarter_turn_deg": 0,
+        "between_houses_stud": 12,
+        "rear_yard_stud": 24,
+        "frontage_edge": "south",
+        "nearest_road": "A1",
+        "yard_or_forecourt": "shared internal yard/parking; unused v1 envelope becomes landscape/infill reserve",
+        "note": "Outer future road skeleton retained; local frontage lanes below bring compact parcels to street."
+      },
+      "access": {
+        "to_road": "A1",
+        "from": [
+          570.0,
+          1244.5
+        ],
+        "needs_frontage_lane": true,
+        "native_built": false
+      }
+    },
+    {
+      "id": "MA",
+      "title": "Рынок",
+      "rect": [
+        -2152.0,
+        -380,
+        -2028.0,
+        -288.0
+      ],
+      "district": "park",
+      "phase": 3,
+      "models": [
+        "Center_Market",
+        "Night_market_side_stalls"
+      ],
+      "note": "",
+      "kind": "building",
+      "v1_envelope": [
+        -2280,
+        -380,
+        -1900,
+        -76
+      ],
+      "measured_models": [
+        {
+          "palette": "Center_Market",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -50.0,
+            -31.538,
+            50.0,
+            34.396
+          ],
+          "dimensions_stud_y_up": [
+            100.0,
+            20.625,
+            65.934
+          ],
+          "triangles": 12694,
+          "parts": 51,
+          "fbx_sha256": "39b017947fb57336c6f2e198e64ca0c3b4f55d504a63a6e3fcd32812a9f4f807"
+        }
+      ],
+      "program": {
+        "building_count": 1,
+        "columns": 1,
+        "rows": 1,
+        "largest_footprint_stud": [
+          100.0,
+          65.934
+        ],
+        "quarter_turn_deg": 0,
+        "between_houses_stud": 12,
+        "rear_yard_stud": 24,
+        "frontage_edge": "north",
+        "nearest_road": "LU2",
+        "yard_or_forecourt": "shared internal yard/parking; unused v1 envelope becomes landscape/infill reserve",
+        "note": "Outer future road skeleton retained; local frontage lanes below bring compact parcels to street."
+      },
+      "access": {
+        "to_road": "LU2",
+        "from": [
+          -2090.0,
+          -334.0
+        ],
+        "needs_frontage_lane": true,
+        "native_built": false
+      }
+    },
+    {
+      "id": "SH",
+      "title": "Продукты",
+      "rect": [
+        -2582.5,
+        -380,
+        -2433.5,
+        -208.0
+      ],
+      "district": "residential",
+      "phase": 3,
+      "models": [
+        "supermarket"
+      ],
+      "note": "",
+      "kind": "building",
+      "v1_envelope": [
+        -2660,
+        -380,
+        -2356,
+        -76
+      ],
+      "measured_models": [
+        {
+          "palette": "supermarket",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -62.367,
+            -71.199,
+            62.367,
+            74.645
+          ],
+          "dimensions_stud_y_up": [
+            124.734,
+            23.857,
+            145.844
+          ],
+          "triangles": 2677,
+          "parts": 28,
+          "fbx_sha256": "55c141fd2b7166219fe27ee88cc26c1f25af21846d27c8ec83814d1f2adce8f7"
+        }
+      ],
+      "program": {
+        "building_count": 1,
+        "columns": 1,
+        "rows": 1,
+        "largest_footprint_stud": [
+          124.734,
+          145.844
+        ],
+        "quarter_turn_deg": 0,
+        "between_houses_stud": 12,
+        "rear_yard_stud": 24,
+        "frontage_edge": "north",
+        "nearest_road": "LU2",
+        "yard_or_forecourt": "shared internal yard/parking; unused v1 envelope becomes landscape/infill reserve",
+        "note": "Outer future road skeleton retained; local frontage lanes below bring compact parcels to street."
+      },
+      "access": {
+        "to_road": "LU2",
+        "from": [
+          -2508.0,
+          -294.0
+        ],
+        "needs_frontage_lane": true,
+        "native_built": false
+      }
+    },
+    {
+      "id": "PO",
+      "title": "Почта",
+      "rect": [
+        -2660,
+        -1059.0,
+        -2507.0,
+        -917.0
+      ],
+      "district": "residential",
+      "phase": 3,
+      "models": [
+        "Night_post_office"
+      ],
+      "note": "",
+      "kind": "building",
+      "v1_envelope": [
+        -2660,
+        -1140,
+        -2356,
+        -836
+      ],
+      "measured_models": [
+        {
+          "palette": "Night_post_office",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -64.311,
+            -56.642,
+            64.311,
+            59.038
+          ],
+          "dimensions_stud_y_up": [
+            128.623,
+            30.543,
+            115.68
+          ],
+          "triangles": 4276,
+          "parts": 27,
+          "fbx_sha256": "7635be70a923a69d244e4505b84251f454b037e8e8b6745ccb0c3a1c4eca56cc"
+        }
+      ],
+      "program": {
+        "building_count": 1,
+        "columns": 1,
+        "rows": 1,
+        "largest_footprint_stud": [
+          128.623,
+          115.68
+        ],
+        "quarter_turn_deg": 0,
+        "between_houses_stud": 12,
+        "rear_yard_stud": 24,
+        "frontage_edge": "west",
+        "nearest_road": "LU2",
+        "yard_or_forecourt": "shared internal yard/parking; unused v1 envelope becomes landscape/infill reserve",
+        "note": "Outer future road skeleton retained; local frontage lanes below bring compact parcels to street."
+      },
+      "access": {
+        "to_road": "LU2",
+        "from": [
+          -2583.5,
+          -988.0
+        ],
+        "needs_frontage_lane": true,
+        "native_built": false
+      }
+    },
+    {
+      "id": "CT",
+      "title": "Стройка",
+      "rect": [
+        -2052,
+        -1292,
+        -1900,
+        -912
+      ],
+      "district": "residential",
+      "phase": 3,
+      "models": [
+        "Night_site_cabin"
+      ],
+      "note": "",
+      "kind": "outdoor"
+    },
+    {
+      "id": "AP",
+      "title": "Квартиры в хрущёвках",
+      "rect": [
+        -2332.0,
+        -1292,
+        -2152.0,
+        -1112.0
+      ],
+      "district": "residential",
+      "phase": 3,
+      "models": [
+        "khrushchevka-5"
+      ],
+      "note": "",
+      "kind": "building",
+      "v1_envelope": [
+        -2356,
+        -1292,
+        -2128,
+        -912
+      ],
+      "measured_models": [
+        {
+          "palette": "khrushchevka-5",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -23.991,
+            -74.79,
+            19.991,
+            78.729
+          ],
+          "dimensions_stud_y_up": [
+            43.982,
+            58.1,
+            153.52
+          ],
+          "triangles": 32057,
+          "parts": 32,
+          "fbx_sha256": "c59da0604f4b92b976be555c3509e9c9e6d085c507fcb49d35a47b89a42cc064"
+        }
+      ],
+      "program": {
+        "building_count": 3,
+        "columns": 3,
+        "rows": 1,
+        "largest_footprint_stud": [
+          43.982,
+          153.52
+        ],
+        "quarter_turn_deg": 0,
+        "between_houses_stud": 12,
+        "rear_yard_stud": 24,
+        "frontage_edge": "north",
+        "nearest_road": "LU2",
+        "yard_or_forecourt": "shared internal yard/parking; unused v1 envelope becomes landscape/infill reserve",
+        "note": "Outer future road skeleton retained; local frontage lanes below bring compact parcels to street."
+      },
+      "access": {
+        "to_road": "LU2",
+        "from": [
+          -2242.0,
+          -1202.0
+        ],
+        "needs_frontage_lane": true,
+        "native_built": false
+      }
+    },
+    {
+      "id": "PN",
+      "title": "Панельный квартал",
+      "rect": [
+        2560.0,
+        -380,
+        2760.0,
+        -170.5
+      ],
+      "district": "east",
+      "phase": 5,
+      "models": [
+        "panel-9-121",
+        "panel-9-box"
+      ],
+      "note": "",
+      "kind": "building",
+      "v1_envelope": [
+        2432,
+        -380,
+        2888,
+        0
+      ],
+      "measured_models": [
+        {
+          "palette": "panel-9-121",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -40.924,
+            -39.776,
+            40.924,
+            39.776
+          ],
+          "dimensions_stud_y_up": [
+            81.849,
+            105.0,
+            79.551
+          ],
+          "triangles": 10279,
+          "parts": 12,
+          "fbx_sha256": "e2b6474d27ba8f5f0d69cb761ad87ffb26657df4b1a206913ae480326a995f38"
+        },
+        {
+          "palette": "panel-9-box",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -31.648,
+            -36.285,
+            31.648,
+            36.285
+          ],
+          "dimensions_stud_y_up": [
+            63.295,
+            105.0,
+            72.571
+          ],
+          "triangles": 8419,
+          "parts": 9,
+          "fbx_sha256": "adf45e6cecab0c412f936d96ed7df9c09efe60c24cf1ffa7421ab3cbfcb3f23f"
+        }
+      ],
+      "program": {
+        "building_count": 4,
+        "columns": 2,
+        "rows": 2,
+        "largest_footprint_stud": [
+          81.849,
+          79.551
+        ],
+        "quarter_turn_deg": 0,
+        "between_houses_stud": 12,
+        "rear_yard_stud": 24,
+        "frontage_edge": "north",
+        "nearest_road": "LU5",
+        "yard_or_forecourt": "shared internal yard/parking; unused v1 envelope becomes landscape/infill reserve",
+        "note": "Outer future road skeleton retained; local frontage lanes below bring compact parcels to street."
+      },
+      "access": {
+        "to_road": "LU5",
+        "from": [
+          2660.0,
+          -275.25
+        ],
+        "needs_frontage_lane": true,
+        "native_built": false
+      }
+    },
+    {
+      "id": "SC",
+      "title": "Школа и двор",
+      "rect": [
+        3090.0,
+        -264.5,
+        3268.0,
+        -115.5
+      ],
+      "district": "east",
+      "phase": 5,
+      "models": [
+        "Night_school"
+      ],
+      "note": "",
+      "kind": "building",
+      "v1_envelope": [
+        3040,
+        -380,
+        3268,
+        0
+      ],
+      "measured_models": [
+        {
+          "palette": "Night_school",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -77.0,
+            -65.0,
+            77.0,
+            58.0
+          ],
+          "dimensions_stud_y_up": [
+            154.0,
+            53.16,
+            123.0
+          ],
+          "triangles": 11054,
+          "parts": 48,
+          "fbx_sha256": "d9ed35b8c7bdb493d29c62a5c80a0fb70c6227569158cfb5eaaaff45ad18e48d"
+        }
+      ],
+      "program": {
+        "building_count": 1,
+        "columns": 1,
+        "rows": 1,
+        "largest_footprint_stud": [
+          154.0,
+          123.0
+        ],
+        "quarter_turn_deg": 0,
+        "between_houses_stud": 12,
+        "rear_yard_stud": 24,
+        "frontage_edge": "east",
+        "nearest_road": "LU5",
+        "yard_or_forecourt": "shared internal yard/parking; unused v1 envelope becomes landscape/infill reserve",
+        "note": "Outer future road skeleton retained; local frontage lanes below bring compact parcels to street."
+      },
+      "access": {
+        "to_road": "LU5",
+        "from": [
+          3179.0,
+          -190.0
+        ],
+        "needs_frontage_lane": true,
+        "native_built": false
+      }
+    },
+    {
+      "id": "FM",
+      "title": "Главный завод",
+      "rect": [
+        1419.0,
+        -1292,
+        1544.5,
+        -1212.5
+      ],
+      "district": "industrial",
+      "phase": 4,
+      "models": [
+        "Factory_Workshop"
+      ],
+      "note": "",
+      "kind": "building",
+      "v1_envelope": [
+        1368,
+        -1292,
+        1596,
+        -912
+      ],
+      "measured_models": [
+        {
+          "palette": "Factory_Workshop",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -22.375,
+            -18.75,
+            22.375,
+            18.75
+          ],
+          "dimensions_stud_y_up": [
+            44.75,
+            24.446,
+            37.5
+          ],
+          "triangles": 21363,
+          "parts": 33,
+          "fbx_sha256": "b7d19d3d115b304a4baf60c451b19e45f26c1d593e2de45ab9c921bfd5516aed"
+        }
+      ],
+      "program": {
+        "building_count": 2,
+        "columns": 2,
+        "rows": 1,
+        "largest_footprint_stud": [
+          44.75,
+          37.5
+        ],
+        "quarter_turn_deg": 0,
+        "between_houses_stud": 12,
+        "rear_yard_stud": 40,
+        "frontage_edge": "north",
+        "nearest_road": "LU4",
+        "yard_or_forecourt": "shared internal yard/parking; unused v1 envelope becomes landscape/infill reserve",
+        "note": "Outer future road skeleton retained; local frontage lanes below bring compact parcels to street."
+      },
+      "access": {
+        "to_road": "LU4",
+        "from": [
+          1481.75,
+          -1252.25
+        ],
+        "needs_frontage_lane": true,
+        "native_built": false
+      }
+    },
+    {
+      "id": "WT",
+      "title": "Склад автокурьера",
+      "rect": [
+        1005.0,
+        -767.5,
+        1198.5,
+        -684.0
+      ],
+      "district": "industrial",
+      "phase": 4,
+      "models": [
+        "Night_warehouse"
+      ],
+      "note": "",
+      "kind": "building",
+      "v1_envelope": [
+        988,
+        -836,
+        1216,
+        -684
+      ],
+      "measured_models": [
+        {
+          "palette": "Night_warehouse",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -28.571,
+            -83.136,
+            28.571,
+            85.968
+          ],
+          "dimensions_stud_y_up": [
+            57.143,
+            17.943,
+            169.103
+          ],
+          "triangles": 11482,
+          "parts": 13,
+          "fbx_sha256": "a52b4631ed902f26ffa4c66226b803cf36f5787a92acf8cabf78701807412609"
+        }
+      ],
+      "program": {
+        "building_count": 1,
+        "columns": 1,
+        "rows": 1,
+        "largest_footprint_stud": [
+          169.103,
+          57.143
+        ],
+        "quarter_turn_deg": 90,
+        "between_houses_stud": 12,
+        "rear_yard_stud": 24,
+        "frontage_edge": "south",
+        "nearest_road": "A0",
+        "yard_or_forecourt": "shared internal yard/parking; unused v1 envelope becomes landscape/infill reserve",
+        "note": "Outer future road skeleton retained; local frontage lanes below bring compact parcels to street."
+      },
+      "access": {
+        "to_road": "A0",
+        "from": [
+          1101.75,
+          -725.75
+        ],
+        "needs_frontage_lane": false,
+        "native_built": false
+      }
+    },
+    {
+      "id": "SA",
+      "title": "Коммунальная база",
+      "rect": [
+        1371.5,
+        -747.5,
+        1440.5,
+        -684.0
+      ],
+      "district": "industrial",
+      "phase": 4,
+      "models": [
+        "Factory_Workshop"
+      ],
+      "note": "Свободный подход восточнее базы, затем регулируемый переход через A0 к остановке U4.",
+      "kind": "building",
+      "entry": [
+        1596,
+        -760
+      ],
+      "v1_envelope": [
+        1292,
+        -836,
+        1520,
+        -684
+      ],
+      "measured_models": [
+        {
+          "palette": "Factory_Workshop",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -22.375,
+            -18.75,
+            22.375,
+            18.75
+          ],
+          "dimensions_stud_y_up": [
+            44.75,
+            24.446,
+            37.5
+          ],
+          "triangles": 21363,
+          "parts": 33,
+          "fbx_sha256": "b7d19d3d115b304a4baf60c451b19e45f26c1d593e2de45ab9c921bfd5516aed"
+        }
+      ],
+      "program": {
+        "building_count": 1,
+        "columns": 1,
+        "rows": 1,
+        "largest_footprint_stud": [
+          44.75,
+          37.5
+        ],
+        "quarter_turn_deg": 0,
+        "between_houses_stud": 12,
+        "rear_yard_stud": 24,
+        "frontage_edge": "south",
+        "nearest_road": "A0",
+        "yard_or_forecourt": "shared internal yard/parking; unused v1 envelope becomes landscape/infill reserve",
+        "note": "Outer future road skeleton retained; local frontage lanes below bring compact parcels to street."
+      },
+      "access": {
+        "to_road": "A0",
+        "from": [
+          1406.0,
+          -715.75
+        ],
+        "needs_frontage_lane": true,
+        "native_built": false
+      }
+    },
+    {
+      "id": "DB",
+      "title": "Автобусное депо",
+      "rect": [
+        1872.0,
+        -1172.0,
+        2052.0,
+        -1032.0
+      ],
+      "district": "industrial",
+      "phase": 4,
+      "models": [
+        "Depot_Bus"
+      ],
+      "note": "",
+      "kind": "building",
+      "v1_envelope": [
+        1824,
+        -1292,
+        2052,
+        -912
+      ],
+      "measured_models": [
+        {
+          "palette": "Depot_Bus",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -92.0,
+            -43.5,
+            60.5,
+            43.96
+          ],
+          "dimensions_stud_y_up": [
+            152.5,
+            31.5,
+            87.46
+          ],
+          "triangles": 2404,
+          "parts": 83,
+          "fbx_sha256": "1256dcbc78f6445dcf85db5b4b61151f3a1504aee0e2b27349a89fbaeb0d303e"
+        }
+      ],
+      "program": {
+        "building_count": 1,
+        "columns": 1,
+        "rows": 1,
+        "largest_footprint_stud": [
+          152.5,
+          87.46
+        ],
+        "quarter_turn_deg": 0,
+        "between_houses_stud": 12,
+        "rear_yard_stud": 40,
+        "frontage_edge": "east",
+        "nearest_road": "LU4",
+        "yard_or_forecourt": "shared internal yard/parking; unused v1 envelope becomes landscape/infill reserve",
+        "note": "Outer future road skeleton retained; local frontage lanes below bring compact parcels to street."
+      },
+      "access": {
+        "to_road": "LU4",
+        "from": [
+          1962.0,
+          -1102.0
+        ],
+        "needs_frontage_lane": true,
+        "native_built": false
+      }
+    },
+    {
+      "id": "DT",
+      "title": "Трамвайное депо",
+      "rect": [
+        2432,
+        -1257.0,
+        2612.0,
+        -1099.5
+      ],
+      "district": "industrial",
+      "phase": 4,
+      "models": [
+        "Depot_Tram"
+      ],
+      "note": "",
+      "kind": "building",
+      "v1_envelope": [
+        2432,
+        -1368,
+        2888,
+        -988
+      ],
+      "measured_models": [
+        {
+          "palette": "Depot_Tram",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -73.0,
+            -57.5,
+            41.5,
+            57.96
+          ],
+          "dimensions_stud_y_up": [
+            114.5,
+            37.0,
+            115.46
+          ],
+          "triangles": 2304,
+          "parts": 78,
+          "fbx_sha256": "7e90dba4b7f0841133f30a7b51119276153f8b5cbbb0c6045fc643151bfb7cc8"
+        }
+      ],
+      "program": {
+        "building_count": 1,
+        "columns": 1,
+        "rows": 1,
+        "largest_footprint_stud": [
+          114.5,
+          115.46
+        ],
+        "quarter_turn_deg": 0,
+        "between_houses_stud": 12,
+        "rear_yard_stud": 40,
+        "frontage_edge": "west",
+        "nearest_road": "B2",
+        "yard_or_forecourt": "shared internal yard/parking; unused v1 envelope becomes landscape/infill reserve",
+        "note": "Outer future road skeleton retained; local frontage lanes below bring compact parcels to street."
+      },
+      "access": {
+        "to_road": "B2",
+        "from": [
+          2522.0,
+          -1178.25
+        ],
+        "needs_frontage_lane": true,
+        "native_built": false
+      }
+    },
+    {
+      "id": "DY",
+      "title": "Троллейбусное депо",
+      "rect": [
+        1848.0,
+        -824.0,
+        2028.0,
+        -684.0
+      ],
+      "district": "industrial",
+      "phase": 4,
+      "models": [
+        "Depot_Bus"
+      ],
+      "note": "",
+      "kind": "building",
+      "v1_envelope": [
+        1824,
+        -836,
+        2052,
+        -684
+      ],
+      "measured_models": [
+        {
+          "palette": "Depot_Bus",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -92.0,
+            -43.5,
+            60.5,
+            43.96
+          ],
+          "dimensions_stud_y_up": [
+            152.5,
+            31.5,
+            87.46
+          ],
+          "triangles": 2404,
+          "parts": 83,
+          "fbx_sha256": "1256dcbc78f6445dcf85db5b4b61151f3a1504aee0e2b27349a89fbaeb0d303e"
+        }
+      ],
+      "program": {
+        "building_count": 1,
+        "columns": 1,
+        "rows": 1,
+        "largest_footprint_stud": [
+          152.5,
+          87.46
+        ],
+        "quarter_turn_deg": 0,
+        "between_houses_stud": 12,
+        "rear_yard_stud": 40,
+        "frontage_edge": "south",
+        "nearest_road": "A0",
+        "yard_or_forecourt": "shared internal yard/parking; unused v1 envelope becomes landscape/infill reserve",
+        "note": "Outer future road skeleton retained; local frontage lanes below bring compact parcels to street."
+      },
+      "access": {
+        "to_road": "A0",
+        "from": [
+          1938.0,
+          -754.0
+        ],
+        "needs_frontage_lane": true,
+        "native_built": false
+      }
+    },
+    {
+      "id": "IM",
+      "title": "Штрафстоянка",
+      "rect": [
+        2432,
+        -912,
+        2964,
+        -684
+      ],
+      "district": "industrial",
+      "phase": 4,
+      "models": [
+        "Night_metal_fence_gate"
+      ],
+      "note": "",
+      "kind": "building",
+      "measurement_status": "No canonical FBX for procedural/native landmark; reserved envelope retained, not called verified."
+    },
+    {
+      "id": "GN",
+      "title": "Гаражи-ракушки",
+      "rect": [
+        -2888,
+        -1292,
+        -2812,
+        -836
+      ],
+      "district": "residential",
+      "phase": 3,
+      "models": [
+        "Night_metal_garage",
+        "brick-yard-garage"
+      ],
+      "note": "",
+      "kind": "outdoor"
+    },
+    {
+      "id": "PV",
+      "title": "Частные дома",
+      "rect": [
+        -3547.0,
+        -96.5,
+        -3420.0,
+        96.5
+      ],
+      "district": "private",
+      "phase": 4,
+      "models": [
+        "Night_house_wood_gable",
+        "Night_house_brick"
+      ],
+      "note": "",
+      "kind": "building",
+      "v1_envelope": [
+        -3876,
+        -380,
+        -3420,
+        380
+      ],
+      "measured_models": [
+        {
+          "palette": "Night_house_wood_gable",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -17.857,
+            -16.875,
+            17.857,
+            16.875
+          ],
+          "dimensions_stud_y_up": [
+            35.714,
+            21.863,
+            33.749
+          ],
+          "triangles": 9653,
+          "parts": 14,
+          "fbx_sha256": "9d1707d42cdbd3a26cd29393fad049cad4b246337b4d7160f21630cef208b90a"
+        },
+        {
+          "palette": "Night_house_brick",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -22.703,
+            -18.491,
+            22.703,
+            18.491
+          ],
+          "dimensions_stud_y_up": [
+            45.405,
+            20.312,
+            36.982
+          ],
+          "triangles": 3830,
+          "parts": 21,
+          "fbx_sha256": "dfa91cec7f343026ba8e706bc665c71c397a12c381c13d3252b744cec46610e2"
+        }
+      ],
+      "program": {
+        "building_count": 6,
+        "columns": 2,
+        "rows": 3,
+        "largest_footprint_stud": [
+          45.405,
+          36.982
+        ],
+        "quarter_turn_deg": 0,
+        "between_houses_stud": 12,
+        "rear_yard_stud": 32,
+        "frontage_edge": "east",
+        "nearest_road": "W0",
+        "yard_or_forecourt": "shared internal yard/parking; unused v1 envelope becomes landscape/infill reserve",
+        "note": "Outer future road skeleton retained; local frontage lanes below bring compact parcels to street."
+      },
+      "access": {
+        "to_road": "W0",
+        "from": [
+          -3483.5,
+          0.0
+        ],
+        "needs_frontage_lane": true,
+        "native_built": false
+      }
+    },
+    {
+      "id": "PK",
+      "title": "Струковский сад",
+      "rect": [
+        -3040,
+        0,
+        -1976,
+        1292
+      ],
+      "district": "park",
+      "phase": 2,
+      "models": [
+        "Tree_Birch",
+        "Night_bench_park"
+      ],
+      "note": "Участок парка включает пруд. Застройка внутри запрещена.",
+      "kind": "park"
+    },
+    {
+      "id": "BK",
+      "title": "Бункер-квест",
+      "rect": [
+        -2964,
+        76,
+        -2812,
+        380
+      ],
+      "district": "park",
+      "phase": 5,
+      "models": [],
+      "note": "Наземный вход и компактная подземная отдельная сцена.",
+      "kind": "building",
+      "measurement_status": "No canonical FBX for procedural/native landmark; reserved envelope retained, not called verified."
+    },
+    {
+      "id": "FE",
+      "title": "Речной причал",
+      "rect": [
+        152,
+        1444,
+        532,
+        1482
+      ],
+      "district": "business",
+      "phase": 6,
+      "models": [],
+      "note": "",
+      "kind": "outdoor"
+    },
+    {
+      "id": "BW",
+      "title": "Западный пляж",
+      "rect": [
+        -2812,
+        1444,
+        -1976,
+        1482
+      ],
+      "district": "park",
+      "phase": 6,
+      "models": [],
+      "note": "",
+      "kind": "outdoor"
+    },
+    {
+      "id": "BE",
+      "title": "Восточный пляж",
+      "rect": [
+        2432,
+        1444,
+        3800,
+        1482
+      ],
+      "district": "east",
+      "phase": 6,
+      "models": [],
+      "note": "",
+      "kind": "outdoor"
+    },
+    {
+      "id": "DA",
+      "title": "Дачи и огороды",
+      "rect": [
+        3706.0,
+        -3468.5,
+        3800.0,
+        -3219.5
+      ],
+      "district": "dacha",
+      "phase": 5,
+      "models": [
+        "Night_house_dacha",
+        "Night_house_wood_old"
+      ],
+      "note": "",
+      "kind": "building",
+      "v1_envelope": [
+        3268,
+        -3800,
+        3800,
+        -2888
+      ],
+      "measured_models": [
+        {
+          "palette": "Night_house_dacha",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -10.63,
+            -10.891,
+            10.63,
+            10.891
+          ],
+          "dimensions_stud_y_up": [
+            21.259,
+            16.071,
+            21.781
+          ],
+          "triangles": 19257,
+          "parts": 24,
+          "fbx_sha256": "c37070f22fd22573eb7c7d2f2e401a2643a17ebeb17a7bd6bf044317bded5b38"
+        },
+        {
+          "palette": "Night_house_wood_old",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -14.433,
+            -17.857,
+            14.433,
+            17.857
+          ],
+          "dimensions_stud_y_up": [
+            28.865,
+            23.465,
+            35.714
+          ],
+          "triangles": 4734,
+          "parts": 10,
+          "fbx_sha256": "01f1c59725424a8fad7fad2ac3e80a4d2e6306d2c30fa05a15b23ff7167770fe"
+        }
+      ],
+      "program": {
+        "building_count": 8,
+        "columns": 2,
+        "rows": 4,
+        "largest_footprint_stud": [
+          28.865,
+          35.714
+        ],
+        "quarter_turn_deg": 0,
+        "between_houses_stud": 12,
+        "rear_yard_stud": 32,
+        "frontage_edge": "east",
+        "nearest_road": "D0",
+        "yard_or_forecourt": "shared internal yard/parking; unused v1 envelope becomes landscape/infill reserve",
+        "note": "Outer future road skeleton retained; local frontage lanes below bring compact parcels to street."
+      },
+      "access": {
+        "to_road": "D0",
+        "from": [
+          3753.0,
+          -3344.0
+        ],
+        "needs_frontage_lane": true,
+        "native_built": false
+      }
+    },
+    {
+      "id": "VE",
+      "title": "Дома Красного Яра",
+      "rect": [
+        4895.0,
+        -3420,
+        5137.0,
+        -3288.0
+      ],
+      "district": "village",
+      "phase": 5,
+      "models": [
+        "Night_house_brick",
+        "Night_house_wood_gable"
+      ],
+      "note": "",
+      "kind": "building",
+      "v1_envelope": [
+        4636,
+        -3420,
+        5396,
+        -2964
+      ],
+      "measured_models": [
+        {
+          "palette": "Night_house_brick",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -22.703,
+            -18.491,
+            22.703,
+            18.491
+          ],
+          "dimensions_stud_y_up": [
+            45.405,
+            20.312,
+            36.982
+          ],
+          "triangles": 3830,
+          "parts": 21,
+          "fbx_sha256": "dfa91cec7f343026ba8e706bc665c71c397a12c381c13d3252b744cec46610e2"
+        },
+        {
+          "palette": "Night_house_wood_gable",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -17.857,
+            -16.875,
+            17.857,
+            16.875
+          ],
+          "dimensions_stud_y_up": [
+            35.714,
+            21.863,
+            33.749
+          ],
+          "triangles": 9653,
+          "parts": 14,
+          "fbx_sha256": "9d1707d42cdbd3a26cd29393fad049cad4b246337b4d7160f21630cef208b90a"
+        }
+      ],
+      "program": {
+        "building_count": 8,
+        "columns": 4,
+        "rows": 2,
+        "largest_footprint_stud": [
+          45.405,
+          36.982
+        ],
+        "quarter_turn_deg": 0,
+        "between_houses_stud": 12,
+        "rear_yard_stud": 32,
+        "frontage_edge": "north",
+        "nearest_road": "V0",
+        "yard_or_forecourt": "shared internal yard/parking; unused v1 envelope becomes landscape/infill reserve",
+        "note": "Outer future road skeleton retained; local frontage lanes below bring compact parcels to street."
+      },
+      "access": {
+        "to_road": "V0",
+        "from": [
+          5016.0,
+          -3354.0
+        ],
+        "needs_frontage_lane": true,
+        "native_built": false
+      }
+    },
+    {
+      "id": "VG",
+      "title": "Магазин посёлка",
+      "rect": [
+        4408,
+        -3278.0,
+        4557.0,
+        -3106.0
+      ],
+      "district": "village",
+      "phase": 5,
+      "models": [
+        "supermarket"
+      ],
+      "note": "",
+      "kind": "building",
+      "v1_envelope": [
+        4408,
+        -3344,
+        4636,
+        -3040
+      ],
+      "measured_models": [
+        {
+          "palette": "supermarket",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -62.367,
+            -71.199,
+            62.367,
+            74.645
+          ],
+          "dimensions_stud_y_up": [
+            124.734,
+            23.857,
+            145.844
+          ],
+          "triangles": 2677,
+          "parts": 28,
+          "fbx_sha256": "55c141fd2b7166219fe27ee88cc26c1f25af21846d27c8ec83814d1f2adce8f7"
+        }
+      ],
+      "program": {
+        "building_count": 1,
+        "columns": 1,
+        "rows": 1,
+        "largest_footprint_stud": [
+          124.734,
+          145.844
+        ],
+        "quarter_turn_deg": 0,
+        "between_houses_stud": 12,
+        "rear_yard_stud": 24,
+        "frontage_edge": "west",
+        "nearest_road": "V0",
+        "yard_or_forecourt": "shared internal yard/parking; unused v1 envelope becomes landscape/infill reserve",
+        "note": "Outer future road skeleton retained; local frontage lanes below bring compact parcels to street."
+      },
+      "access": {
+        "to_road": "V0",
+        "from": [
+          4482.5,
+          -3192.0
+        ],
+        "needs_frontage_lane": true,
+        "native_built": false
+      }
+    },
+    {
+      "id": "VC",
+      "title": "Клуб посёлка",
+      "rect": [
+        5273.0,
+        -2907.0,
+        5367.0,
+        -2812.0
+      ],
+      "district": "village",
+      "phase": 5,
+      "models": [
+        "Center_Cafe_Terrace"
+      ],
+      "note": "",
+      "kind": "building",
+      "v1_envelope": [
+        5168,
+        -2964,
+        5472,
+        -2812
+      ],
+      "measured_models": [
+        {
+          "palette": "Center_Cafe_Terrace",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -34.982,
+            -34.264,
+            34.982,
+            34.264
+          ],
+          "dimensions_stud_y_up": [
+            69.965,
+            19.825,
+            68.528
+          ],
+          "triangles": 4643,
+          "parts": 23,
+          "fbx_sha256": "bbccd40e1ef0296e5add2880ac6ed822b81c84c46f3eae9f389a310e10c3539d"
+        }
+      ],
+      "program": {
+        "building_count": 1,
+        "columns": 1,
+        "rows": 1,
+        "largest_footprint_stud": [
+          69.965,
+          68.528
+        ],
+        "quarter_turn_deg": 0,
+        "between_houses_stud": 12,
+        "rear_yard_stud": 24,
+        "frontage_edge": "south",
+        "nearest_road": "V0",
+        "yard_or_forecourt": "shared internal yard/parking; unused v1 envelope becomes landscape/infill reserve",
+        "note": "Outer future road skeleton retained; local frontage lanes below bring compact parcels to street."
+      },
+      "access": {
+        "to_road": "V0",
+        "from": [
+          5320.0,
+          -2859.5
+        ],
+        "needs_frontage_lane": true,
+        "native_built": false
+      }
+    },
+    {
+      "id": "VF",
+      "title": "АЗС и пост на трассе",
+      "rect": [
+        4166.0,
+        -2660,
+        4346.0,
+        -2530.0
+      ],
+      "district": "village",
+      "phase": 5,
+      "models": [
+        "GasStation_Totneft",
+        "Night_site_cabin"
+      ],
+      "note": "",
+      "kind": "building",
+      "v1_envelope": [
+        4104,
+        -2660,
+        4408,
+        -2432
+      ],
+      "measured_models": [
+        {
+          "palette": "GasStation_Totneft",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -49.268,
+            -43.42,
+            49.268,
+            43.42
+          ],
+          "dimensions_stud_y_up": [
+            98.536,
+            32.143,
+            86.839
+          ],
+          "triangles": 15779,
+          "parts": 36,
+          "fbx_sha256": "250f300569c25c2d7b137cb27b12ae865a2ff4c9a219f15869570bdc4c0b06a2"
+        },
+        {
+          "palette": "Night_site_cabin",
+          "category": "buildings",
+          "bounds_local_xz": [
+            -16.004,
+            -7.456,
+            16.004,
+            7.456
+          ],
+          "dimensions_stud_y_up": [
+            32.008,
+            11.357,
+            14.912
+          ],
+          "triangles": 17526,
+          "parts": 16,
+          "fbx_sha256": "68a4ad8950b9cdce5e0fe9092a20a404fc2f760c092d7965403332cfb8b68cdf"
+        }
+      ],
+      "program": {
+        "building_count": 1,
+        "columns": 1,
+        "rows": 1,
+        "largest_footprint_stud": [
+          98.536,
+          86.839
+        ],
+        "quarter_turn_deg": 0,
+        "between_houses_stud": 12,
+        "rear_yard_stud": 40,
+        "frontage_edge": "north",
+        "nearest_road": "H1",
+        "yard_or_forecourt": "shared internal yard/parking; unused v1 envelope becomes landscape/infill reserve",
+        "note": "Outer future road skeleton retained; local frontage lanes below bring compact parcels to street."
+      },
+      "access": {
+        "to_road": "H1",
+        "from": [
+          4256.0,
+          -2595.0
+        ],
+        "needs_frontage_lane": true,
+        "native_built": false
+      }
+    },
+    {
+      "id": "KD",
+      "title": "Автодром и картинг",
+      "rect": [
+        3420,
+        -380,
+        4332,
+        380
+      ],
+      "district": "industrial",
+      "phase": 5,
+      "models": [],
+      "note": "",
+      "kind": "outdoor"
+    },
+    {
+      "id": "SB",
+      "title": "Причал и парк другого берега",
+      "rect": [
+        1824,
+        3572,
+        2736,
+        3876
+      ],
+      "district": "south",
+      "phase": 6,
+      "models": [],
+      "note": "",
+      "kind": "park"
+    },
+    {
+      "id": "X1",
+      "title": "Резерв северо-запад",
+      "rect": [
+        -4484,
+        -4104,
+        -1520,
+        -2584
+      ],
+      "district": "reserve",
+      "phase": 7,
+      "models": [],
+      "note": "Не заполнять до отдельного обновления.",
+      "kind": "reserve"
+    },
+    {
+      "id": "X2",
+      "title": "Резерв северный центр",
+      "rect": [
+        -1292,
+        -4104,
+        1976,
+        -2736
+      ],
+      "district": "reserve",
+      "phase": 7,
+      "models": [],
+      "note": "Не заполнять до отдельного обновления.",
+      "kind": "reserve"
+    },
+    {
+      "id": "X3",
+      "title": "Резерв восток",
+      "rect": [
+        3496,
+        608,
+        4408,
+        1216
+      ],
+      "district": "reserve",
+      "phase": 7,
+      "models": [],
+      "note": "Не заполнять до отдельного обновления.",
+      "kind": "reserve"
+    },
+    {
+      "id": "X4",
+      "title": "Резерв частного сектора",
+      "rect": [
+        -5700,
+        -1596,
+        -4712,
+        1140
+      ],
+      "district": "reserve",
+      "phase": 7,
+      "models": [],
+      "note": "Не заполнять до отдельного обновления.",
+      "kind": "reserve"
+    },
+    {
+      "id": "X5",
+      "title": "Резерв другого берега",
+      "rect": [
+        -3800,
+        3572,
+        1216,
+        4256
+      ],
+      "district": "reserve",
+      "phase": 7,
+      "models": [],
+      "note": "Не заполнять до отдельного обновления.",
+      "kind": "reserve"
+    },
+    {
+      "id": "VS",
+      "title": "Привокзальная площадь",
+      "rect": [
+        -1048,
+        -150,
+        -472,
+        131
+      ],
+      "district": "historic",
+      "phase": 1,
+      "models": [],
+      "kind": "outdoor",
+      "note": "Pedestrian plaza connecting the built station to the built street. Two planted islands, clear central path; no large new slab over existing station geometry."
+    }
+  ],
+  "markers": [
+    {
+      "name": "TODO_Station_Entrance",
+      "title": "Вокзал и паспорт",
+      "plot": "ST",
+      "point": [
+        -825.0,
+        0.8,
+        -207.0
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Station_Interact",
+      "title": "Вокзал и паспорт · действие",
+      "plot": "ST",
+      "point": [
+        -825.0,
+        0.8,
+        -217.0
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Bank_Entrance",
+      "title": "Банк",
+      "plot": "BN",
+      "point": [
+        -923.224,
+        0.5,
+        191.857
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Bank_Interact",
+      "title": "Банк · действие",
+      "plot": "BN",
+      "point": [
+        -923.224,
+        0.5,
+        197.857
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_PhoneShop_Entrance",
+      "title": "Салон связи",
+      "plot": "PH",
+      "point": [
+        -1014.493,
+        0.5,
+        178.091
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_PhoneShop_Interact",
+      "title": "Салон связи · действие",
+      "plot": "PH",
+      "point": [
+        -1014.493,
+        0.5,
+        184.091
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Depot_Entrance",
+      "title": "Лоло Пицца · курьер",
+      "plot": "CU",
+      "point": [
+        -835.424,
+        0.5,
+        175.0
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Depot_Interact",
+      "title": "Лоло Пицца · курьер · действие",
+      "plot": "CU",
+      "point": [
+        -835.424,
+        0.5,
+        181.0
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Factory_Entrance",
+      "title": "Учебный цех завода",
+      "plot": "FW",
+      "point": [
+        -774.406,
+        0.5,
+        177.321
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Factory_Interact",
+      "title": "Учебный цех завода · действие",
+      "plot": "FW",
+      "point": [
+        -774.406,
+        0.5,
+        183.321
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Dormitory_Entrance",
+      "title": "Общежитие",
+      "plot": "DO",
+      "point": [
+        -728.335,
+        0.5,
+        176.75
+      ],
+      "status": "future"
+    },
+    {
+      "name": "TODO_Dormitory_Interact",
+      "title": "Общежитие · действие",
+      "plot": "DO",
+      "point": [
+        -728.335,
+        0.5,
+        182.75
+      ],
+      "status": "future"
+    },
+    {
+      "name": "TODO_KuibyshevSquare_Entrance",
+      "title": "Площадь Куйбышева",
+      "plot": "SQ",
+      "point": [
+        -1292,
+        0,
+        760
+      ],
+      "status": "future"
+    },
+    {
+      "name": "TODO_KuibyshevSquare_Interact",
+      "title": "Площадь Куйбышева · действие",
+      "plot": "SQ",
+      "point": [
+        -1292,
+        0,
+        760
+      ],
+      "status": "future"
+    },
+    {
+      "name": "TODO_Opera_Entrance",
+      "title": "Опера",
+      "plot": "OP",
+      "point": [
+        -266,
+        0,
+        1064
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Opera_Interact",
+      "title": "Опера · действие",
+      "plot": "OP",
+      "point": [
+        -266,
+        0,
+        1064
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Soyuz_Entrance",
+      "title": "Союз и музей",
+      "plot": "SO",
+      "point": [
+        950,
+        0,
+        760
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Soyuz_Interact",
+      "title": "Союз и музей · действие",
+      "plot": "SO",
+      "point": [
+        950,
+        0,
+        760
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_CityHall_Entrance",
+      "title": "Мэрия / ЦОН",
+      "plot": "MQ",
+      "point": [
+        -219.08,
+        0,
+        38.25
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_CityHall_Interact",
+      "title": "Мэрия / ЦОН · действие",
+      "plot": "MQ",
+      "point": [
+        -219.08,
+        0,
+        38.25
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Radio_Entrance",
+      "title": "Городское радио",
+      "plot": "RD",
+      "point": [
+        -218.16,
+        0,
+        813.125
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Radio_Interact",
+      "title": "Городское радио · действие",
+      "plot": "RD",
+      "point": [
+        -218.16,
+        0,
+        813.125
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_School_Entrance",
+      "title": "Автошкола и площадка",
+      "plot": "DS",
+      "point": [
+        316.0,
+        0,
+        -364.0
+      ],
+      "status": "existing",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_School_Interact",
+      "title": "Автошкола и площадка · действие",
+      "plot": "DS",
+      "point": [
+        316.0,
+        0,
+        -364.0
+      ],
+      "status": "existing",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Dealer_Entrance",
+      "title": "Автосалон",
+      "plot": "DL",
+      "point": [
+        456.0,
+        0,
+        368.24
+      ],
+      "status": "existing",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Dealer_Interact",
+      "title": "Автосалон · действие",
+      "plot": "DL",
+      "point": [
+        456.0,
+        0,
+        368.24
+      ],
+      "status": "existing",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Tuning_Entrance",
+      "title": "Тюнинг-ателье",
+      "plot": "TU",
+      "point": [
+        831.76,
+        0,
+        -210.375
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Tuning_Interact",
+      "title": "Тюнинг-ателье · действие",
+      "plot": "TU",
+      "point": [
+        831.76,
+        0,
+        -210.375
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_TrafficPolice_Entrance",
+      "title": "ДПС",
+      "plot": "DP",
+      "point": [
+        555.5,
+        0,
+        577.36
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_TrafficPolice_Interact",
+      "title": "ДПС · действие",
+      "plot": "DP",
+      "point": [
+        555.5,
+        0,
+        577.36
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Hospital_Entrance",
+      "title": "Больница и скорая",
+      "plot": "HO",
+      "point": [
+        1291.98,
+        0,
+        1212.875
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Hospital_Interact",
+      "title": "Больница и скорая · действие",
+      "plot": "HO",
+      "point": [
+        1291.98,
+        0,
+        1212.875
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_FireStation_Entrance",
+      "title": "Пожарная часть",
+      "plot": "FI",
+      "point": [
+        1122.75,
+        0,
+        -1286.92
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_FireStation_Interact",
+      "title": "Пожарная часть · действие",
+      "plot": "FI",
+      "point": [
+        1122.75,
+        0,
+        -1286.92
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Taxi_Entrance",
+      "title": "Таксопарк",
+      "plot": "TX",
+      "point": [
+        -61.48,
+        0,
+        -349.25
+      ],
+      "status": "existing",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Taxi_Interact",
+      "title": "Таксопарк · действие",
+      "plot": "TX",
+      "point": [
+        -61.48,
+        0,
+        -349.25
+      ],
+      "status": "existing",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Mechanic_Entrance",
+      "title": "СТО механика",
+      "plot": "ME",
+      "point": [
+        1520.0,
+        0,
+        -374.28
+      ],
+      "status": "existing",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Mechanic_Interact",
+      "title": "СТО механика · действие",
+      "plot": "ME",
+      "point": [
+        1520.0,
+        0,
+        -374.28
+      ],
+      "status": "existing",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Cafe_Entrance",
+      "title": "Кафе у набережной",
+      "plot": "CA",
+      "point": [
+        579.4,
+        0,
+        1284.4
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Cafe_Interact",
+      "title": "Кафе у набережной · действие",
+      "plot": "CA",
+      "point": [
+        579.4,
+        0,
+        1284.4
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Market_Entrance",
+      "title": "Рынок",
+      "plot": "MA",
+      "point": [
+        -2102.4,
+        0,
+        -372.64
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Market_Interact",
+      "title": "Рынок · действие",
+      "plot": "MA",
+      "point": [
+        -2102.4,
+        0,
+        -372.64
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Grocery_Entrance",
+      "title": "Продукты",
+      "plot": "SH",
+      "point": [
+        -2545.25,
+        0,
+        -366.24
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Grocery_Interact",
+      "title": "Продукты · действие",
+      "plot": "SH",
+      "point": [
+        -2545.25,
+        0,
+        -366.24
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Postal_Entrance",
+      "title": "Почта",
+      "plot": "PO",
+      "point": [
+        -2647.76,
+        0,
+        -1023.5
+      ],
+      "status": "existing",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Postal_Interact",
+      "title": "Почта · действие",
+      "plot": "PO",
+      "point": [
+        -2647.76,
+        0,
+        -1023.5
+      ],
+      "status": "existing",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Construction_Entrance",
+      "title": "Стройка",
+      "plot": "CT",
+      "point": [
+        -1976,
+        0,
+        -1330
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Construction_Interact",
+      "title": "Стройка · действие",
+      "plot": "CT",
+      "point": [
+        -1976,
+        0,
+        -1330
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Apartments_Entrance",
+      "title": "Квартиры в хрущёвках",
+      "plot": "AP",
+      "point": [
+        -2272.0,
+        0,
+        -1277.6
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Apartments_Interact",
+      "title": "Квартиры в хрущёвках · действие",
+      "plot": "AP",
+      "point": [
+        -2272.0,
+        0,
+        -1277.6
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_PanelHousing_Entrance",
+      "title": "Панельный квартал",
+      "plot": "PN",
+      "point": [
+        2693.333,
+        0,
+        -363.24
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_PanelHousing_Interact",
+      "title": "Панельный квартал · действие",
+      "plot": "PN",
+      "point": [
+        2693.333,
+        0,
+        -363.24
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_SchoolYard_Entrance",
+      "title": "Школа и двор",
+      "plot": "SC",
+      "point": [
+        3253.76,
+        0,
+        -175.1
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_SchoolYard_Interact",
+      "title": "Школа и двор · действие",
+      "plot": "SC",
+      "point": [
+        3253.76,
+        0,
+        -175.1
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_FactoryMain_Entrance",
+      "title": "Главный завод",
+      "plot": "FM",
+      "point": [
+        1502.667,
+        0,
+        -1285.64
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_FactoryMain_Interact",
+      "title": "Главный завод · действие",
+      "plot": "FM",
+      "point": [
+        1502.667,
+        0,
+        -1285.64
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_CarCourier_Entrance",
+      "title": "Склад автокурьера",
+      "plot": "WT",
+      "point": [
+        1020.48,
+        0,
+        -725.75
+      ],
+      "status": "existing",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_CarCourier_Interact",
+      "title": "Склад автокурьера · действие",
+      "plot": "WT",
+      "point": [
+        1020.48,
+        0,
+        -725.75
+      ],
+      "status": "existing",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Sanitation_Entrance",
+      "title": "Коммунальная база",
+      "plot": "SA",
+      "point": [
+        1434.98,
+        0,
+        -715.75
+      ],
+      "status": "existing",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Sanitation_Interact",
+      "title": "Коммунальная база · действие",
+      "plot": "SA",
+      "point": [
+        1434.98,
+        0,
+        -715.75
+      ],
+      "status": "existing",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Bus_Entrance",
+      "title": "Автобусное депо",
+      "plot": "DB",
+      "point": [
+        2037.6,
+        0,
+        -1088.0
+      ],
+      "status": "existing",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Bus_Interact",
+      "title": "Автобусное депо · действие",
+      "plot": "DB",
+      "point": [
+        2037.6,
+        0,
+        -1088.0
+      ],
+      "status": "existing",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Tram_Entrance",
+      "title": "Трамвайное депо",
+      "plot": "DT",
+      "point": [
+        2446.4,
+        0,
+        -1244.4
+      ],
+      "status": "existing",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Tram_Interact",
+      "title": "Трамвайное депо · действие",
+      "plot": "DT",
+      "point": [
+        2446.4,
+        0,
+        -1244.4
+      ],
+      "status": "existing",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Trolley_Entrance",
+      "title": "Троллейбусное депо",
+      "plot": "DY",
+      "point": [
+        2013.6,
+        0,
+        -754.0
+      ],
+      "status": "existing",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Trolley_Interact",
+      "title": "Троллейбусное депо · действие",
+      "plot": "DY",
+      "point": [
+        2013.6,
+        0,
+        -754.0
+      ],
+      "status": "existing",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Impound_Entrance",
+      "title": "Штрафстоянка",
+      "plot": "IM",
+      "point": [
+        2280,
+        0,
+        -760
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Impound_Interact",
+      "title": "Штрафстоянка · действие",
+      "plot": "IM",
+      "point": [
+        2280,
+        0,
+        -760
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Garages_Entrance",
+      "title": "Гаражи-ракушки",
+      "plot": "GN",
+      "point": [
+        -2774,
+        0,
+        -1064
+      ],
+      "status": "future"
+    },
+    {
+      "name": "TODO_Garages_Interact",
+      "title": "Гаражи-ракушки · действие",
+      "plot": "GN",
+      "point": [
+        -2774,
+        0,
+        -1064
+      ],
+      "status": "future"
+    },
+    {
+      "name": "TODO_PrivateHousing_Entrance",
+      "title": "Частные дома",
+      "plot": "PV",
+      "point": [
+        -3536.84,
+        0,
+        -38.6
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_PrivateHousing_Interact",
+      "title": "Частные дома · действие",
+      "plot": "PV",
+      "point": [
+        -3536.84,
+        0,
+        -38.6
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_StrukovskyPark_Entrance",
+      "title": "Струковский сад",
+      "plot": "PK",
+      "point": [
+        -2736,
+        0,
+        494
+      ],
+      "status": "future"
+    },
+    {
+      "name": "TODO_StrukovskyPark_Interact",
+      "title": "Струковский сад · действие",
+      "plot": "PK",
+      "point": [
+        -2736,
+        0,
+        494
+      ],
+      "status": "future"
+    },
+    {
+      "name": "TODO_Bunker_Entrance",
+      "title": "Бункер-квест",
+      "plot": "BK",
+      "point": [
+        -2774,
+        0,
+        152
+      ],
+      "status": "future"
+    },
+    {
+      "name": "TODO_Bunker_Interact",
+      "title": "Бункер-квест · действие",
+      "plot": "BK",
+      "point": [
+        -2774,
+        0,
+        152
+      ],
+      "status": "future"
+    },
+    {
+      "name": "TODO_RiverPier_Entrance",
+      "title": "Речной причал",
+      "plot": "FE",
+      "point": [
+        304,
+        0,
+        1330
+      ],
+      "status": "future"
+    },
+    {
+      "name": "TODO_RiverPier_Interact",
+      "title": "Речной причал · действие",
+      "plot": "FE",
+      "point": [
+        304,
+        0,
+        1330
+      ],
+      "status": "future"
+    },
+    {
+      "name": "TODO_BeachWest_Entrance",
+      "title": "Западный пляж",
+      "plot": "BW",
+      "point": [
+        -1824,
+        0,
+        1330
+      ],
+      "status": "future"
+    },
+    {
+      "name": "TODO_BeachWest_Interact",
+      "title": "Западный пляж · действие",
+      "plot": "BW",
+      "point": [
+        -1824,
+        0,
+        1330
+      ],
+      "status": "future"
+    },
+    {
+      "name": "TODO_BeachEast_Entrance",
+      "title": "Восточный пляж",
+      "plot": "BE",
+      "point": [
+        2432,
+        0,
+        1406
+      ],
+      "status": "future"
+    },
+    {
+      "name": "TODO_BeachEast_Interact",
+      "title": "Восточный пляж · действие",
+      "plot": "BE",
+      "point": [
+        2432,
+        0,
+        1406
+      ],
+      "status": "future"
+    },
+    {
+      "name": "TODO_Dacha_Entrance",
+      "title": "Дачи и огороды",
+      "plot": "DA",
+      "point": [
+        3792.48,
+        0,
+        -3239.42
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Dacha_Interact",
+      "title": "Дачи и огороды · действие",
+      "plot": "DA",
+      "point": [
+        3792.48,
+        0,
+        -3239.42
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_VillageHousing_Entrance",
+      "title": "Дома Красного Яра",
+      "plot": "VE",
+      "point": [
+        4943.4,
+        0,
+        -3298.56
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_VillageHousing_Interact",
+      "title": "Дома Красного Яра · действие",
+      "plot": "VE",
+      "point": [
+        4943.4,
+        0,
+        -3298.56
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_VillageShop_Entrance",
+      "title": "Магазин посёлка",
+      "plot": "VG",
+      "point": [
+        4419.92,
+        0,
+        -3119.76
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_VillageShop_Interact",
+      "title": "Магазин посёлка · действие",
+      "plot": "VG",
+      "point": [
+        4419.92,
+        0,
+        -3119.76
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_VillageClub_Entrance",
+      "title": "Клуб посёлка",
+      "plot": "VC",
+      "point": [
+        5296.5,
+        0,
+        -2819.6
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_VillageClub_Interact",
+      "title": "Клуб посёлка · действие",
+      "plot": "VC",
+      "point": [
+        5296.5,
+        0,
+        -2819.6
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_HighwayFuel_Entrance",
+      "title": "АЗС и пост на трассе",
+      "plot": "VF",
+      "point": [
+        4180.4,
+        0,
+        -2616.667
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_HighwayFuel_Interact",
+      "title": "АЗС и пост на трассе · действие",
+      "plot": "VF",
+      "point": [
+        4180.4,
+        0,
+        -2616.667
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Karting_Entrance",
+      "title": "Автодром и картинг",
+      "plot": "KD",
+      "point": [
+        3382,
+        0,
+        -152
+      ],
+      "status": "future"
+    },
+    {
+      "name": "TODO_Karting_Interact",
+      "title": "Автодром и картинг · действие",
+      "plot": "KD",
+      "point": [
+        3382,
+        0,
+        -152
+      ],
+      "status": "future"
+    },
+    {
+      "name": "TODO_FarBank_Entrance",
+      "title": "Причал и парк другого берега",
+      "plot": "SB",
+      "point": [
+        2280,
+        0,
+        3914
+      ],
+      "status": "future"
+    },
+    {
+      "name": "TODO_FarBank_Interact",
+      "title": "Причал и парк другого берега · действие",
+      "plot": "SB",
+      "point": [
+        2280,
+        0,
+        3914
+      ],
+      "status": "future"
+    },
+    {
+      "name": "TODO_Spawn_Entrance",
+      "title": "Спавн",
+      "plot": "ST",
+      "point": [
+        -760,
+        0,
+        0
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Passport_Entrance",
+      "title": "Паспорт · вход",
+      "plot": "ST",
+      "point": [
+        -825.0,
+        0.8,
+        -207.0
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Passport_Interact",
+      "title": "Паспорт · стойка",
+      "plot": "ST",
+      "point": [
+        -825.0,
+        0.8,
+        -217.0
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Passport_Photo",
+      "title": "Паспорт · фото",
+      "plot": "ST",
+      "point": [
+        -825.0,
+        0.8,
+        -217.0
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Bank_Operator",
+      "title": "Банк · оператор",
+      "plot": "BN",
+      "point": [
+        -923.224,
+        0.5,
+        199.857
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Bank_ATM",
+      "title": "Банк · банкомат",
+      "plot": "BN",
+      "point": [
+        -933.224,
+        0.5,
+        193.857
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Depot_Loading",
+      "title": "Курьер · посылки",
+      "plot": "CU",
+      "point": [
+        -857.424,
+        1,
+        175.0
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Depot_WorkBay",
+      "title": "Мопеды",
+      "plot": "CU",
+      "point": [
+        -857.424,
+        0.5,
+        205.5
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Factory_SortA",
+      "title": "Цех · SortA",
+      "plot": "FW",
+      "point": [
+        -779.049,
+        0.5,
+        188.75
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Factory_SortB",
+      "title": "Цех · SortB",
+      "plot": "FW",
+      "point": [
+        -769.049,
+        0.5,
+        188.75
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Factory_Blank",
+      "title": "Цех · Blank",
+      "plot": "FW",
+      "point": [
+        -759.049,
+        0.5,
+        188.75
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Factory_Fold",
+      "title": "Цех · Fold",
+      "plot": "FW",
+      "point": [
+        -779.049,
+        0.5,
+        198.75
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Factory_Seal",
+      "title": "Цех · Seal",
+      "plot": "FW",
+      "point": [
+        -769.049,
+        0.5,
+        198.75
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Factory_Dispatch",
+      "title": "Цех · Dispatch",
+      "plot": "FW",
+      "point": [
+        -759.049,
+        0.5,
+        198.75
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Construction_Materials",
+      "title": "Строитель · Materials",
+      "plot": "CT",
+      "point": [
+        -1976,
+        0,
+        -1064
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Construction_Assembly",
+      "title": "Строитель · Assembly",
+      "plot": "CT",
+      "point": [
+        -1900,
+        0,
+        -1064
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Construction_Inspection",
+      "title": "Строитель · Inspection",
+      "plot": "CT",
+      "point": [
+        -1824,
+        0,
+        -1064
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Postal_Sorting",
+      "title": "Почта · Sorting",
+      "plot": "PO",
+      "point": [
+        -2621.75,
+        0,
+        -988.0
+      ],
+      "status": "existing",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Postal_Registry",
+      "title": "Почта · Registry",
+      "plot": "PO",
+      "point": [
+        -2545.25,
+        0,
+        -988.0
+      ],
+      "status": "existing",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Mechanic_Diagnostic",
+      "title": "Механик · Diagnostic",
+      "plot": "ME",
+      "point": [
+        1506.75,
+        0,
+        -344.25
+      ],
+      "status": "existing",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Mechanic_Parts",
+      "title": "Механик · Parts",
+      "plot": "ME",
+      "point": [
+        1520.0,
+        0,
+        -344.25
+      ],
+      "status": "existing",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Mechanic_Repair",
+      "title": "Механик · Repair",
+      "plot": "ME",
+      "point": [
+        1533.25,
+        0,
+        -344.25
+      ],
+      "status": "existing",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_CarCourier_Loading",
+      "title": "Склад · загрузка",
+      "plot": "WT",
+      "point": [
+        1134.0,
+        0,
+        -725.75
+      ],
+      "status": "existing",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Sanitation_Loading",
+      "title": "Коммунальная · загрузка",
+      "plot": "SA",
+      "point": [
+        1394.5,
+        0,
+        -715.75
+      ],
+      "status": "existing",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Fuel_Interact",
+      "title": "АЗС · колонка",
+      "plot": "VF",
+      "point": [
+        4211.0,
+        0,
+        -2616.667
+      ],
+      "status": "existing",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Minibus_Entrance",
+      "title": "Маршрутка · найм",
+      "plot": "ST",
+      "point": [
+        -1102,
+        0,
+        126
+      ],
+      "status": "existing"
+    },
+    {
+      "name": "TODO_Address_Center_01",
+      "title": "Адрес доставки · Center_01",
+      "plot": "DO",
+      "point": [
+        -728.335,
+        0.5,
+        176.75
+      ],
+      "status": "future"
+    },
+    {
+      "name": "TODO_Address_Center_02",
+      "title": "Адрес доставки · Center_02",
+      "plot": "DO",
+      "point": [
+        -728.335,
+        0.5,
+        176.75
+      ],
+      "status": "future"
+    },
+    {
+      "name": "TODO_Address_Residential_01",
+      "title": "Адрес доставки · Residential_01",
+      "plot": "AP",
+      "point": [
+        -2317.6,
+        0,
+        -1184.0
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Address_Panel_01",
+      "title": "Адрес доставки · Panel_01",
+      "plot": "PN",
+      "point": [
+        2660.0,
+        0,
+        -296.2
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Address_Village_01",
+      "title": "Адрес доставки · Village_01",
+      "plot": "VE",
+      "point": [
+        4943.4,
+        0,
+        -3332.0
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    },
+    {
+      "name": "TODO_Address_Dacha_01",
+      "title": "Адрес доставки · Dacha_01",
+      "plot": "DA",
+      "point": [
+        3759.714,
+        0,
+        -3281.75
+      ],
+      "status": "future",
+      "layout_status": "v2 parcel-level proposal; align with the final model doorway before Studio placement"
+    }
+  ],
+  "transit": [
+    {
+      "id": "U1",
+      "title": "Вокзал · центр",
+      "mode": "bus_trolley",
+      "lines": [
+        "Б1",
+        "Т1"
+      ],
+      "points": [
+        [
+          -1520,
+          -456
+        ],
+        [
+          -304,
+          -456
+        ],
+        [
+          -304,
+          456
+        ],
+        [
+          -1520,
+          456
+        ],
+        [
+          -1520,
+          -456
+        ]
+      ],
+      "stops": [
+        {
+          "id": "U1_01",
+          "point": [
+            -1520,
+            -456
+          ],
+          "marker": "TODO_BusStop_U1_01",
+          "title": "Вокзал · центр · 01"
+        },
+        {
+          "id": "U1_02",
+          "point": [
+            -1216,
+            -456
+          ],
+          "marker": "TODO_BusStop_U1_02",
+          "title": "Вокзал · центр · 02"
+        },
+        {
+          "id": "U1_03",
+          "point": [
+            -912,
+            -456
+          ],
+          "marker": "TODO_BusStop_U1_03",
+          "title": "Вокзал · центр · 03"
+        },
+        {
+          "id": "U1_04",
+          "point": [
+            -608,
+            -456
+          ],
+          "marker": "TODO_BusStop_U1_04",
+          "title": "Вокзал · центр · 04"
+        },
+        {
+          "id": "U1_05",
+          "point": [
+            -304,
+            -456
+          ],
+          "marker": "TODO_BusStop_U1_05",
+          "title": "Вокзал · центр · 05"
+        },
+        {
+          "id": "U1_06",
+          "point": [
+            -304,
+            -152
+          ],
+          "marker": "TODO_BusStop_U1_06",
+          "title": "Вокзал · центр · 06"
+        },
+        {
+          "id": "U1_07",
+          "point": [
+            -304,
+            152
+          ],
+          "marker": "TODO_BusStop_U1_07",
+          "title": "Вокзал · центр · 07"
+        },
+        {
+          "id": "U1_08",
+          "point": [
+            -304,
+            456
+          ],
+          "marker": "TODO_BusStop_U1_08",
+          "title": "Вокзал · центр · 08"
+        },
+        {
+          "id": "U1_09",
+          "point": [
+            -608,
+            456
+          ],
+          "marker": "TODO_BusStop_U1_09",
+          "title": "Вокзал · центр · 09"
+        },
+        {
+          "id": "U1_10",
+          "point": [
+            -912,
+            456
+          ],
+          "marker": "TODO_BusStop_U1_10",
+          "title": "Вокзал · центр · 10"
+        },
+        {
+          "id": "U1_11",
+          "point": [
+            -1216,
+            456
+          ],
+          "marker": "TODO_BusStop_U1_11",
+          "title": "Вокзал · центр · 11"
+        },
+        {
+          "id": "U1_12",
+          "point": [
+            -1520,
+            456
+          ],
+          "marker": "TODO_BusStop_U1_12",
+          "title": "Вокзал · центр · 12"
+        },
+        {
+          "id": "U1_13",
+          "point": [
+            -1520,
+            152
+          ],
+          "marker": "TODO_BusStop_U1_13",
+          "title": "Вокзал · центр · 13"
+        },
+        {
+          "id": "U1_14",
+          "point": [
+            -1520,
+            -152
+          ],
+          "marker": "TODO_BusStop_U1_14",
+          "title": "Вокзал · центр · 14"
+        }
+      ],
+      "phase": 1
+    },
+    {
+      "id": "U2",
+      "title": "Жилые кварталы",
+      "mode": "bus_trolley",
+      "lines": [
+        "Б2",
+        "Т2"
+      ],
+      "points": [
+        [
+          -2736,
+          -1368
+        ],
+        [
+          -1520,
+          -1368
+        ],
+        [
+          -1520,
+          -456
+        ],
+        [
+          -2736,
+          -456
+        ],
+        [
+          -2736,
+          -1368
+        ]
+      ],
+      "stops": [
+        {
+          "id": "U2_01",
+          "point": [
+            -2736,
+            -1368
+          ],
+          "marker": "TODO_BusStop_U2_01",
+          "title": "Жилые кварталы · 01"
+        },
+        {
+          "id": "U2_02",
+          "point": [
+            -2432,
+            -1368
+          ],
+          "marker": "TODO_BusStop_U2_02",
+          "title": "Жилые кварталы · 02"
+        },
+        {
+          "id": "U2_03",
+          "point": [
+            -2128,
+            -1368
+          ],
+          "marker": "TODO_BusStop_U2_03",
+          "title": "Жилые кварталы · 03"
+        },
+        {
+          "id": "U2_04",
+          "point": [
+            -1824,
+            -1368
+          ],
+          "marker": "TODO_BusStop_U2_04",
+          "title": "Жилые кварталы · 04"
+        },
+        {
+          "id": "U2_05",
+          "point": [
+            -1520,
+            -1368
+          ],
+          "marker": "TODO_BusStop_U2_05",
+          "title": "Жилые кварталы · 05"
+        },
+        {
+          "id": "U2_06",
+          "point": [
+            -1520,
+            -1064
+          ],
+          "marker": "TODO_BusStop_U2_06",
+          "title": "Жилые кварталы · 06"
+        },
+        {
+          "id": "U2_07",
+          "point": [
+            -1520,
+            -760
+          ],
+          "marker": "TODO_BusStop_U2_07",
+          "title": "Жилые кварталы · 07"
+        },
+        {
+          "id": "U1_01",
+          "point": [
+            -1520,
+            -456
+          ],
+          "marker": "TODO_BusStop_U1_01",
+          "title": "Жилые кварталы · 08"
+        },
+        {
+          "id": "U2_09",
+          "point": [
+            -1824,
+            -456
+          ],
+          "marker": "TODO_BusStop_U2_09",
+          "title": "Жилые кварталы · 09"
+        },
+        {
+          "id": "U2_10",
+          "point": [
+            -2128,
+            -456
+          ],
+          "marker": "TODO_BusStop_U2_10",
+          "title": "Жилые кварталы · 10"
+        },
+        {
+          "id": "U2_11",
+          "point": [
+            -2432,
+            -456
+          ],
+          "marker": "TODO_BusStop_U2_11",
+          "title": "Жилые кварталы · 11"
+        },
+        {
+          "id": "U2_12",
+          "point": [
+            -2736,
+            -456
+          ],
+          "marker": "TODO_BusStop_U2_12",
+          "title": "Жилые кварталы · 12"
+        },
+        {
+          "id": "U2_13",
+          "point": [
+            -2736,
+            -760
+          ],
+          "marker": "TODO_BusStop_U2_13",
+          "title": "Жилые кварталы · 13"
+        },
+        {
+          "id": "U2_14",
+          "point": [
+            -2736,
+            -1064
+          ],
+          "marker": "TODO_BusStop_U2_14",
+          "title": "Жилые кварталы · 14"
+        }
+      ],
+      "phase": 3
+    },
+    {
+      "id": "U3",
+      "title": "Деловой район",
+      "mode": "bus_trolley",
+      "lines": [
+        "Б3",
+        "Т3"
+      ],
+      "points": [
+        [
+          -304,
+          -456
+        ],
+        [
+          912,
+          -456
+        ],
+        [
+          912,
+          456
+        ],
+        [
+          -304,
+          456
+        ],
+        [
+          -304,
+          -456
+        ]
+      ],
+      "stops": [
+        {
+          "id": "U1_05",
+          "point": [
+            -304,
+            -456
+          ],
+          "marker": "TODO_BusStop_U1_05",
+          "title": "Деловой район · 01"
+        },
+        {
+          "id": "U3_02",
+          "point": [
+            0,
+            -456
+          ],
+          "marker": "TODO_BusStop_U3_02",
+          "title": "Деловой район · 02"
+        },
+        {
+          "id": "U3_03",
+          "point": [
+            304,
+            -456
+          ],
+          "marker": "TODO_BusStop_U3_03",
+          "title": "Деловой район · 03"
+        },
+        {
+          "id": "U3_04",
+          "point": [
+            608,
+            -456
+          ],
+          "marker": "TODO_BusStop_U3_04",
+          "title": "Деловой район · 04"
+        },
+        {
+          "id": "U3_05",
+          "point": [
+            912,
+            -456
+          ],
+          "marker": "TODO_BusStop_U3_05",
+          "title": "Деловой район · 05"
+        },
+        {
+          "id": "U3_06",
+          "point": [
+            912,
+            -152
+          ],
+          "marker": "TODO_BusStop_U3_06",
+          "title": "Деловой район · 06"
+        },
+        {
+          "id": "U3_07",
+          "point": [
+            912,
+            152
+          ],
+          "marker": "TODO_BusStop_U3_07",
+          "title": "Деловой район · 07"
+        },
+        {
+          "id": "U3_08",
+          "point": [
+            912,
+            456
+          ],
+          "marker": "TODO_BusStop_U3_08",
+          "title": "Деловой район · 08"
+        },
+        {
+          "id": "U3_09",
+          "point": [
+            608,
+            456
+          ],
+          "marker": "TODO_BusStop_U3_09",
+          "title": "Деловой район · 09"
+        },
+        {
+          "id": "U3_10",
+          "point": [
+            304,
+            456
+          ],
+          "marker": "TODO_BusStop_U3_10",
+          "title": "Деловой район · 10"
+        },
+        {
+          "id": "U3_11",
+          "point": [
+            0,
+            456
+          ],
+          "marker": "TODO_BusStop_U3_11",
+          "title": "Деловой район · 11"
+        },
+        {
+          "id": "U1_08",
+          "point": [
+            -304,
+            456
+          ],
+          "marker": "TODO_BusStop_U1_08",
+          "title": "Деловой район · 12"
+        },
+        {
+          "id": "U1_07",
+          "point": [
+            -304,
+            152
+          ],
+          "marker": "TODO_BusStop_U1_07",
+          "title": "Деловой район · 13"
+        },
+        {
+          "id": "U1_06",
+          "point": [
+            -304,
+            -152
+          ],
+          "marker": "TODO_BusStop_U1_06",
+          "title": "Деловой район · 14"
+        }
+      ],
+      "phase": 2
+    },
+    {
+      "id": "U4",
+      "title": "Промзона",
+      "mode": "bus_trolley",
+      "lines": [
+        "Б4",
+        "Т4"
+      ],
+      "points": [
+        [
+          912,
+          -1368
+        ],
+        [
+          2128,
+          -1368
+        ],
+        [
+          2128,
+          -456
+        ],
+        [
+          912,
+          -456
+        ],
+        [
+          912,
+          -1368
+        ]
+      ],
+      "stops": [
+        {
+          "id": "U4_01",
+          "point": [
+            912,
+            -1368
+          ],
+          "marker": "TODO_BusStop_U4_01",
+          "title": "Промзона · 01"
+        },
+        {
+          "id": "U4_02",
+          "point": [
+            1216,
+            -1368
+          ],
+          "marker": "TODO_BusStop_U4_02",
+          "title": "Промзона · 02"
+        },
+        {
+          "id": "U4_03",
+          "point": [
+            1520,
+            -1368
+          ],
+          "marker": "TODO_BusStop_U4_03",
+          "title": "Промзона · 03"
+        },
+        {
+          "id": "U4_04",
+          "point": [
+            1824,
+            -1368
+          ],
+          "marker": "TODO_BusStop_U4_04",
+          "title": "Промзона · 04"
+        },
+        {
+          "id": "U4_05",
+          "point": [
+            2128,
+            -1368
+          ],
+          "marker": "TODO_BusStop_U4_05",
+          "title": "Промзона · 05"
+        },
+        {
+          "id": "U4_06",
+          "point": [
+            2128,
+            -1064
+          ],
+          "marker": "TODO_BusStop_U4_06",
+          "title": "Промзона · 06"
+        },
+        {
+          "id": "U4_07",
+          "point": [
+            2128,
+            -760
+          ],
+          "marker": "TODO_BusStop_U4_07",
+          "title": "Промзона · 07"
+        },
+        {
+          "id": "U4_08",
+          "point": [
+            2128,
+            -456
+          ],
+          "marker": "TODO_BusStop_U4_08",
+          "title": "Промзона · 08"
+        },
+        {
+          "id": "U4_09",
+          "point": [
+            1824,
+            -456
+          ],
+          "marker": "TODO_BusStop_U4_09",
+          "title": "Промзона · 09"
+        },
+        {
+          "id": "U4_10",
+          "point": [
+            1520,
+            -456
+          ],
+          "marker": "TODO_BusStop_U4_10",
+          "title": "Промзона · 10"
+        },
+        {
+          "id": "U4_11",
+          "point": [
+            1216,
+            -456
+          ],
+          "marker": "TODO_BusStop_U4_11",
+          "title": "Промзона · 11"
+        },
+        {
+          "id": "U3_05",
+          "point": [
+            912,
+            -456
+          ],
+          "marker": "TODO_BusStop_U3_05",
+          "title": "Промзона · 12"
+        },
+        {
+          "id": "U4_13",
+          "point": [
+            912,
+            -760
+          ],
+          "marker": "TODO_BusStop_U4_13",
+          "title": "Промзона · 13"
+        },
+        {
+          "id": "U4_14",
+          "point": [
+            912,
+            -1064
+          ],
+          "marker": "TODO_BusStop_U4_14",
+          "title": "Промзона · 14"
+        }
+      ],
+      "phase": 4
+    },
+    {
+      "id": "U5",
+      "title": "Восточные кварталы",
+      "mode": "bus_trolley",
+      "lines": [
+        "Б5"
+      ],
+      "points": [
+        [
+          2128,
+          -456
+        ],
+        [
+          3344,
+          -456
+        ],
+        [
+          3344,
+          456
+        ],
+        [
+          2128,
+          456
+        ],
+        [
+          2128,
+          -456
+        ]
+      ],
+      "stops": [
+        {
+          "id": "U4_08",
+          "point": [
+            2128,
+            -456
+          ],
+          "marker": "TODO_BusStop_U4_08",
+          "title": "Восточные кварталы · 01"
+        },
+        {
+          "id": "U5_02",
+          "point": [
+            2432,
+            -456
+          ],
+          "marker": "TODO_BusStop_U5_02",
+          "title": "Восточные кварталы · 02"
+        },
+        {
+          "id": "U5_03",
+          "point": [
+            2736,
+            -456
+          ],
+          "marker": "TODO_BusStop_U5_03",
+          "title": "Восточные кварталы · 03"
+        },
+        {
+          "id": "U5_04",
+          "point": [
+            3040,
+            -456
+          ],
+          "marker": "TODO_BusStop_U5_04",
+          "title": "Восточные кварталы · 04"
+        },
+        {
+          "id": "U5_05",
+          "point": [
+            3344,
+            -456
+          ],
+          "marker": "TODO_BusStop_U5_05",
+          "title": "Восточные кварталы · 05"
+        },
+        {
+          "id": "U5_06",
+          "point": [
+            3344,
+            -152
+          ],
+          "marker": "TODO_BusStop_U5_06",
+          "title": "Восточные кварталы · 06"
+        },
+        {
+          "id": "U5_07",
+          "point": [
+            3344,
+            152
+          ],
+          "marker": "TODO_BusStop_U5_07",
+          "title": "Восточные кварталы · 07"
+        },
+        {
+          "id": "U5_08",
+          "point": [
+            3344,
+            456
+          ],
+          "marker": "TODO_BusStop_U5_08",
+          "title": "Восточные кварталы · 08"
+        },
+        {
+          "id": "U5_09",
+          "point": [
+            3040,
+            456
+          ],
+          "marker": "TODO_BusStop_U5_09",
+          "title": "Восточные кварталы · 09"
+        },
+        {
+          "id": "U5_10",
+          "point": [
+            2736,
+            456
+          ],
+          "marker": "TODO_BusStop_U5_10",
+          "title": "Восточные кварталы · 10"
+        },
+        {
+          "id": "U5_11",
+          "point": [
+            2432,
+            456
+          ],
+          "marker": "TODO_BusStop_U5_11",
+          "title": "Восточные кварталы · 11"
+        },
+        {
+          "id": "U5_12",
+          "point": [
+            2128,
+            456
+          ],
+          "marker": "TODO_BusStop_U5_12",
+          "title": "Восточные кварталы · 12"
+        },
+        {
+          "id": "U5_13",
+          "point": [
+            2128,
+            152
+          ],
+          "marker": "TODO_BusStop_U5_13",
+          "title": "Восточные кварталы · 13"
+        },
+        {
+          "id": "U5_14",
+          "point": [
+            2128,
+            -152
+          ],
+          "marker": "TODO_BusStop_U5_14",
+          "title": "Восточные кварталы · 14"
+        }
+      ],
+      "phase": 5
+    },
+    {
+      "id": "U6",
+      "title": "Частный сектор",
+      "mode": "bus_trolley",
+      "lines": [
+        "Б6"
+      ],
+      "points": [
+        [
+          -3952,
+          -456
+        ],
+        [
+          -2736,
+          -456
+        ],
+        [
+          -2736,
+          456
+        ],
+        [
+          -3952,
+          456
+        ],
+        [
+          -3952,
+          -456
+        ]
+      ],
+      "stops": [
+        {
+          "id": "U6_01",
+          "point": [
+            -3952,
+            -456
+          ],
+          "marker": "TODO_BusStop_U6_01",
+          "title": "Частный сектор · 01"
+        },
+        {
+          "id": "U6_02",
+          "point": [
+            -3648,
+            -456
+          ],
+          "marker": "TODO_BusStop_U6_02",
+          "title": "Частный сектор · 02"
+        },
+        {
+          "id": "U6_03",
+          "point": [
+            -3344,
+            -456
+          ],
+          "marker": "TODO_BusStop_U6_03",
+          "title": "Частный сектор · 03"
+        },
+        {
+          "id": "U6_04",
+          "point": [
+            -3040,
+            -456
+          ],
+          "marker": "TODO_BusStop_U6_04",
+          "title": "Частный сектор · 04"
+        },
+        {
+          "id": "U2_12",
+          "point": [
+            -2736,
+            -456
+          ],
+          "marker": "TODO_BusStop_U2_12",
+          "title": "Частный сектор · 05"
+        },
+        {
+          "id": "U6_06",
+          "point": [
+            -2736,
+            -152
+          ],
+          "marker": "TODO_BusStop_U6_06",
+          "title": "Частный сектор · 06"
+        },
+        {
+          "id": "U6_07",
+          "point": [
+            -2736,
+            152
+          ],
+          "marker": "TODO_BusStop_U6_07",
+          "title": "Частный сектор · 07"
+        },
+        {
+          "id": "U6_08",
+          "point": [
+            -2736,
+            456
+          ],
+          "marker": "TODO_BusStop_U6_08",
+          "title": "Частный сектор · 08"
+        },
+        {
+          "id": "U6_09",
+          "point": [
+            -3040,
+            456
+          ],
+          "marker": "TODO_BusStop_U6_09",
+          "title": "Частный сектор · 09"
+        },
+        {
+          "id": "U6_10",
+          "point": [
+            -3344,
+            456
+          ],
+          "marker": "TODO_BusStop_U6_10",
+          "title": "Частный сектор · 10"
+        },
+        {
+          "id": "U6_11",
+          "point": [
+            -3648,
+            456
+          ],
+          "marker": "TODO_BusStop_U6_11",
+          "title": "Частный сектор · 11"
+        },
+        {
+          "id": "U6_12",
+          "point": [
+            -3952,
+            456
+          ],
+          "marker": "TODO_BusStop_U6_12",
+          "title": "Частный сектор · 12"
+        },
+        {
+          "id": "U6_13",
+          "point": [
+            -3952,
+            152
+          ],
+          "marker": "TODO_BusStop_U6_13",
+          "title": "Частный сектор · 13"
+        },
+        {
+          "id": "U6_14",
+          "point": [
+            -3952,
+            -152
+          ],
+          "marker": "TODO_BusStop_U6_14",
+          "title": "Частный сектор · 14"
+        }
+      ],
+      "phase": 4
+    },
+    {
+      "id": "U7",
+      "title": "Музей · больница",
+      "mode": "bus_trolley",
+      "lines": [
+        "Б7",
+        "Т5"
+      ],
+      "points": [
+        [
+          912,
+          456
+        ],
+        [
+          2128,
+          456
+        ],
+        [
+          2128,
+          1368
+        ],
+        [
+          912,
+          1368
+        ],
+        [
+          912,
+          456
+        ]
+      ],
+      "stops": [
+        {
+          "id": "U3_08",
+          "point": [
+            912,
+            456
+          ],
+          "marker": "TODO_BusStop_U3_08",
+          "title": "Музей · больница · 01"
+        },
+        {
+          "id": "U7_02",
+          "point": [
+            1216,
+            456
+          ],
+          "marker": "TODO_BusStop_U7_02",
+          "title": "Музей · больница · 02"
+        },
+        {
+          "id": "U7_03",
+          "point": [
+            1520,
+            456
+          ],
+          "marker": "TODO_BusStop_U7_03",
+          "title": "Музей · больница · 03"
+        },
+        {
+          "id": "U7_04",
+          "point": [
+            1824,
+            456
+          ],
+          "marker": "TODO_BusStop_U7_04",
+          "title": "Музей · больница · 04"
+        },
+        {
+          "id": "U5_12",
+          "point": [
+            2128,
+            456
+          ],
+          "marker": "TODO_BusStop_U5_12",
+          "title": "Музей · больница · 05"
+        },
+        {
+          "id": "U7_06",
+          "point": [
+            2128,
+            760
+          ],
+          "marker": "TODO_BusStop_U7_06",
+          "title": "Музей · больница · 06"
+        },
+        {
+          "id": "U7_07",
+          "point": [
+            2128,
+            1064
+          ],
+          "marker": "TODO_BusStop_U7_07",
+          "title": "Музей · больница · 07"
+        },
+        {
+          "id": "U7_08",
+          "point": [
+            2128,
+            1368
+          ],
+          "marker": "TODO_BusStop_U7_08",
+          "title": "Музей · больница · 08"
+        },
+        {
+          "id": "U7_09",
+          "point": [
+            1824,
+            1368
+          ],
+          "marker": "TODO_BusStop_U7_09",
+          "title": "Музей · больница · 09"
+        },
+        {
+          "id": "U7_10",
+          "point": [
+            1520,
+            1368
+          ],
+          "marker": "TODO_BusStop_U7_10",
+          "title": "Музей · больница · 10"
+        },
+        {
+          "id": "U7_11",
+          "point": [
+            1216,
+            1368
+          ],
+          "marker": "TODO_BusStop_U7_11",
+          "title": "Музей · больница · 11"
+        },
+        {
+          "id": "U7_12",
+          "point": [
+            912,
+            1368
+          ],
+          "marker": "TODO_BusStop_U7_12",
+          "title": "Музей · больница · 12"
+        },
+        {
+          "id": "U7_13",
+          "point": [
+            912,
+            1064
+          ],
+          "marker": "TODO_BusStop_U7_13",
+          "title": "Музей · больница · 13"
+        },
+        {
+          "id": "U7_14",
+          "point": [
+            912,
+            760
+          ],
+          "marker": "TODO_BusStop_U7_14",
+          "title": "Музей · больница · 14"
+        }
+      ],
+      "phase": 3
+    },
+    {
+      "id": "U8",
+      "title": "Площадь · опера",
+      "mode": "bus_trolley",
+      "lines": [
+        "Б8",
+        "Т6"
+      ],
+      "points": [
+        [
+          -1520,
+          456
+        ],
+        [
+          -304,
+          456
+        ],
+        [
+          -304,
+          1368
+        ],
+        [
+          -1520,
+          1368
+        ],
+        [
+          -1520,
+          456
+        ]
+      ],
+      "stops": [
+        {
+          "id": "U1_12",
+          "point": [
+            -1520,
+            456
+          ],
+          "marker": "TODO_BusStop_U1_12",
+          "title": "Площадь · опера · 01"
+        },
+        {
+          "id": "U1_11",
+          "point": [
+            -1216,
+            456
+          ],
+          "marker": "TODO_BusStop_U1_11",
+          "title": "Площадь · опера · 02"
+        },
+        {
+          "id": "U1_10",
+          "point": [
+            -912,
+            456
+          ],
+          "marker": "TODO_BusStop_U1_10",
+          "title": "Площадь · опера · 03"
+        },
+        {
+          "id": "U1_09",
+          "point": [
+            -608,
+            456
+          ],
+          "marker": "TODO_BusStop_U1_09",
+          "title": "Площадь · опера · 04"
+        },
+        {
+          "id": "U1_08",
+          "point": [
+            -304,
+            456
+          ],
+          "marker": "TODO_BusStop_U1_08",
+          "title": "Площадь · опера · 05"
+        },
+        {
+          "id": "U8_06",
+          "point": [
+            -304,
+            760
+          ],
+          "marker": "TODO_BusStop_U8_06",
+          "title": "Площадь · опера · 06"
+        },
+        {
+          "id": "U8_07",
+          "point": [
+            -304,
+            1064
+          ],
+          "marker": "TODO_BusStop_U8_07",
+          "title": "Площадь · опера · 07"
+        },
+        {
+          "id": "U8_08",
+          "point": [
+            -304,
+            1368
+          ],
+          "marker": "TODO_BusStop_U8_08",
+          "title": "Площадь · опера · 08"
+        },
+        {
+          "id": "U8_09",
+          "point": [
+            -608,
+            1368
+          ],
+          "marker": "TODO_BusStop_U8_09",
+          "title": "Площадь · опера · 09"
+        },
+        {
+          "id": "U8_10",
+          "point": [
+            -912,
+            1368
+          ],
+          "marker": "TODO_BusStop_U8_10",
+          "title": "Площадь · опера · 10"
+        },
+        {
+          "id": "U8_11",
+          "point": [
+            -1216,
+            1368
+          ],
+          "marker": "TODO_BusStop_U8_11",
+          "title": "Площадь · опера · 11"
+        },
+        {
+          "id": "U8_12",
+          "point": [
+            -1520,
+            1368
+          ],
+          "marker": "TODO_BusStop_U8_12",
+          "title": "Площадь · опера · 12"
+        },
+        {
+          "id": "U8_13",
+          "point": [
+            -1520,
+            1064
+          ],
+          "marker": "TODO_BusStop_U8_13",
+          "title": "Площадь · опера · 13"
+        },
+        {
+          "id": "U8_14",
+          "point": [
+            -1520,
+            760
+          ],
+          "marker": "TODO_BusStop_U8_14",
+          "title": "Площадь · опера · 14"
+        }
+      ],
+      "phase": 2
+    },
+    {
+      "id": "U9",
+      "title": "Мэрия · набережная",
+      "mode": "bus_trolley",
+      "lines": [
+        "Б9"
+      ],
+      "points": [
+        [
+          -304,
+          456
+        ],
+        [
+          912,
+          456
+        ],
+        [
+          912,
+          1368
+        ],
+        [
+          -304,
+          1368
+        ],
+        [
+          -304,
+          456
+        ]
+      ],
+      "stops": [
+        {
+          "id": "U1_08",
+          "point": [
+            -304,
+            456
+          ],
+          "marker": "TODO_BusStop_U1_08",
+          "title": "Мэрия · набережная · 01"
+        },
+        {
+          "id": "U3_11",
+          "point": [
+            0,
+            456
+          ],
+          "marker": "TODO_BusStop_U3_11",
+          "title": "Мэрия · набережная · 02"
+        },
+        {
+          "id": "U3_10",
+          "point": [
+            304,
+            456
+          ],
+          "marker": "TODO_BusStop_U3_10",
+          "title": "Мэрия · набережная · 03"
+        },
+        {
+          "id": "U3_09",
+          "point": [
+            608,
+            456
+          ],
+          "marker": "TODO_BusStop_U3_09",
+          "title": "Мэрия · набережная · 04"
+        },
+        {
+          "id": "U3_08",
+          "point": [
+            912,
+            456
+          ],
+          "marker": "TODO_BusStop_U3_08",
+          "title": "Мэрия · набережная · 05"
+        },
+        {
+          "id": "U7_14",
+          "point": [
+            912,
+            760
+          ],
+          "marker": "TODO_BusStop_U7_14",
+          "title": "Мэрия · набережная · 06"
+        },
+        {
+          "id": "U7_13",
+          "point": [
+            912,
+            1064
+          ],
+          "marker": "TODO_BusStop_U7_13",
+          "title": "Мэрия · набережная · 07"
+        },
+        {
+          "id": "U7_12",
+          "point": [
+            912,
+            1368
+          ],
+          "marker": "TODO_BusStop_U7_12",
+          "title": "Мэрия · набережная · 08"
+        },
+        {
+          "id": "U9_09",
+          "point": [
+            608,
+            1368
+          ],
+          "marker": "TODO_BusStop_U9_09",
+          "title": "Мэрия · набережная · 09"
+        },
+        {
+          "id": "U9_10",
+          "point": [
+            304,
+            1368
+          ],
+          "marker": "TODO_BusStop_U9_10",
+          "title": "Мэрия · набережная · 10"
+        },
+        {
+          "id": "U9_11",
+          "point": [
+            0,
+            1368
+          ],
+          "marker": "TODO_BusStop_U9_11",
+          "title": "Мэрия · набережная · 11"
+        },
+        {
+          "id": "U8_08",
+          "point": [
+            -304,
+            1368
+          ],
+          "marker": "TODO_BusStop_U8_08",
+          "title": "Мэрия · набережная · 12"
+        },
+        {
+          "id": "U8_07",
+          "point": [
+            -304,
+            1064
+          ],
+          "marker": "TODO_BusStop_U8_07",
+          "title": "Мэрия · набережная · 13"
+        },
+        {
+          "id": "U8_06",
+          "point": [
+            -304,
+            760
+          ],
+          "marker": "TODO_BusStop_U8_06",
+          "title": "Мэрия · набережная · 14"
+        }
+      ],
+      "phase": 3
+    },
+    {
+      "id": "TR1",
+      "title": "Трамвай · вокзал и жильё",
+      "mode": "tram",
+      "lines": [
+        "TR1"
+      ],
+      "points": [
+        [
+          -1672,
+          -1216
+        ],
+        [
+          -456,
+          -1216
+        ],
+        [
+          -456,
+          -608
+        ],
+        [
+          -1672,
+          -608
+        ],
+        [
+          -1672,
+          -1216
+        ]
+      ],
+      "phase": 4,
+      "stops": [
+        {
+          "id": "TR1_01",
+          "point": [
+            -1672,
+            -1216
+          ],
+          "marker": "TODO_TramStop_TR1_01",
+          "title": "Трамвай · вокзал и жильё · 01"
+        },
+        {
+          "id": "TR1_02",
+          "point": [
+            -1368,
+            -1216
+          ],
+          "marker": "TODO_TramStop_TR1_02",
+          "title": "Трамвай · вокзал и жильё · 02"
+        },
+        {
+          "id": "TR1_03",
+          "point": [
+            -1064,
+            -1216
+          ],
+          "marker": "TODO_TramStop_TR1_03",
+          "title": "Трамвай · вокзал и жильё · 03"
+        },
+        {
+          "id": "TR1_04",
+          "point": [
+            -760,
+            -1216
+          ],
+          "marker": "TODO_TramStop_TR1_04",
+          "title": "Трамвай · вокзал и жильё · 04"
+        },
+        {
+          "id": "TR1_05",
+          "point": [
+            -456,
+            -1216
+          ],
+          "marker": "TODO_TramStop_TR1_05",
+          "title": "Трамвай · вокзал и жильё · 05"
+        },
+        {
+          "id": "TR1_06",
+          "point": [
+            -456,
+            -912
+          ],
+          "marker": "TODO_TramStop_TR1_06",
+          "title": "Трамвай · вокзал и жильё · 06"
+        },
+        {
+          "id": "TR1_07",
+          "point": [
+            -456,
+            -608
+          ],
+          "marker": "TODO_TramStop_TR1_07",
+          "title": "Трамвай · вокзал и жильё · 07"
+        },
+        {
+          "id": "TR1_08",
+          "point": [
+            -760,
+            -608
+          ],
+          "marker": "TODO_TramStop_TR1_08",
+          "title": "Трамвай · вокзал и жильё · 08"
+        },
+        {
+          "id": "TR1_09",
+          "point": [
+            -1064,
+            -608
+          ],
+          "marker": "TODO_TramStop_TR1_09",
+          "title": "Трамвай · вокзал и жильё · 09"
+        },
+        {
+          "id": "TR1_10",
+          "point": [
+            -1368,
+            -608
+          ],
+          "marker": "TODO_TramStop_TR1_10",
+          "title": "Трамвай · вокзал и жильё · 10"
+        },
+        {
+          "id": "TR1_11",
+          "point": [
+            -1672,
+            -608
+          ],
+          "marker": "TODO_TramStop_TR1_11",
+          "title": "Трамвай · вокзал и жильё · 11"
+        },
+        {
+          "id": "TR1_12",
+          "point": [
+            -1672,
+            -912
+          ],
+          "marker": "TODO_TramStop_TR1_12",
+          "title": "Трамвай · вокзал и жильё · 12"
+        }
+      ]
+    },
+    {
+      "id": "TR2",
+      "title": "Трамвай · деловой и депо",
+      "mode": "tram",
+      "lines": [
+        "TR2"
+      ],
+      "points": [
+        [
+          456,
+          -1520
+        ],
+        [
+          1672,
+          -1520
+        ],
+        [
+          1672,
+          -608
+        ],
+        [
+          456,
+          -608
+        ],
+        [
+          456,
+          -1520
+        ]
+      ],
+      "phase": 4,
+      "stops": [
+        {
+          "title": "Трамвай TR2 · 01",
+          "point": [
+            456,
+            -1520
+          ],
+          "marker": "TODO_TramStop_TR2_01"
+        },
+        {
+          "title": "Трамвай TR2 · 02",
+          "point": [
+            760,
+            -1520
+          ],
+          "marker": "TODO_TramStop_TR2_02"
+        },
+        {
+          "title": "Трамвай TR2 · 03",
+          "point": [
+            1064,
+            -1520
+          ],
+          "marker": "TODO_TramStop_TR2_03"
+        },
+        {
+          "title": "Трамвай TR2 · 04",
+          "point": [
+            1368,
+            -1520
+          ],
+          "marker": "TODO_TramStop_TR2_04"
+        },
+        {
+          "title": "Трамвай TR2 · 05",
+          "point": [
+            1672,
+            -1520
+          ],
+          "marker": "TODO_TramStop_TR2_05"
+        },
+        {
+          "title": "Трамвай TR2 · 06",
+          "point": [
+            1672,
+            -1216
+          ],
+          "marker": "TODO_TramStop_TR2_06"
+        },
+        {
+          "title": "Трамвай TR2 · 07",
+          "point": [
+            1672,
+            -912
+          ],
+          "marker": "TODO_TramStop_TR2_07"
+        },
+        {
+          "title": "Трамвай TR2 · 08",
+          "point": [
+            1672,
+            -608
+          ],
+          "marker": "TODO_TramStop_TR2_08"
+        },
+        {
+          "title": "Трамвай TR2 · 09",
+          "point": [
+            1368,
+            -608
+          ],
+          "marker": "TODO_TramStop_TR2_09"
+        },
+        {
+          "title": "Трамвай TR2 · 10",
+          "point": [
+            1064,
+            -608
+          ],
+          "marker": "TODO_TramStop_TR2_10"
+        },
+        {
+          "title": "Трамвай TR2 · 11",
+          "point": [
+            760,
+            -608
+          ],
+          "marker": "TODO_TramStop_TR2_11"
+        },
+        {
+          "title": "Трамвай TR2 · 12",
+          "point": [
+            456,
+            -608
+          ],
+          "marker": "TODO_TramStop_TR2_12"
+        },
+        {
+          "title": "Трамвай TR2 · 13",
+          "point": [
+            456,
+            -912
+          ],
+          "marker": "TODO_TramStop_TR2_13"
+        },
+        {
+          "title": "Трамвай TR2 · 14",
+          "point": [
+            456,
+            -1216
+          ],
+          "marker": "TODO_TramStop_TR2_14"
+        }
+      ]
+    },
+    {
+      "id": "M101",
+      "title": "Маршрутка №101",
+      "mode": "minibus",
+      "lines": [
+        "101"
+      ],
+      "phase": 5,
+      "points": [
+        [
+          -760,
+          152
+        ],
+        [
+          -304,
+          152
+        ],
+        [
+          -304,
+          -608
+        ],
+        [
+          4560,
+          -608
+        ],
+        [
+          5700,
+          -608
+        ],
+        [
+          5700,
+          -2128
+        ],
+        [
+          4028,
+          -2128
+        ],
+        [
+          4028,
+          -2736
+        ],
+        [
+          4788,
+          -2736
+        ]
+      ],
+      "stops": [
+        {
+          "id": "Station",
+          "title": "Вокзал",
+          "point": [
+            -760,
+            152
+          ],
+          "marker": "TODO_MinibusStop_Station"
+        },
+        {
+          "id": "Exit",
+          "title": "Выезд",
+          "point": [
+            4560,
+            -608
+          ],
+          "marker": "TODO_MinibusStop_Exit"
+        },
+        {
+          "id": "Fuel",
+          "title": "АЗС / дачи / пост ДПС",
+          "point": [
+            4028,
+            -2736
+          ],
+          "marker": "TODO_MinibusStop_Fuel"
+        },
+        {
+          "id": "KrasnyYar",
+          "title": "Красный Яр",
+          "point": [
+            4484,
+            -2736
+          ],
+          "marker": "TODO_MinibusStop_KrasnyYar"
+        },
+        {
+          "id": "Turnaround",
+          "title": "Разворот",
+          "point": [
+            4788,
+            -2736
+          ],
+          "marker": "TODO_MinibusStop_Turnaround"
+        }
+      ]
+    }
+  ],
+  "walks": [
+    {
+      "id": "passport",
+      "title": "Паспорт",
+      "points": [
+        [
+          -760,
+          0
+        ],
+        [
+          -825.0,
+          0
+        ],
+        [
+          -825.0,
+          -207.0
+        ]
+      ],
+      "crossing_delay_s": 0,
+      "max_s": 40,
+      "status": "calculated only; proposed crosswalk at x=-836, native input not tested"
+    },
+    {
+      "id": "bank",
+      "title": "Сбор",
+      "points": [
+        [
+          -760,
+          0
+        ],
+        [
+          -836,
+          0
+        ],
+        [
+          -836,
+          133
+        ],
+        [
+          -836,
+          167.5
+        ],
+        [
+          -923.224,
+          167.5
+        ],
+        [
+          -923.224,
+          191.857
+        ]
+      ],
+      "crossing_delay_s": 4,
+      "max_s": 40,
+      "status": "calculated only; proposed crosswalk at x=-836, native input not tested"
+    },
+    {
+      "id": "phone",
+      "title": "Связист",
+      "points": [
+        [
+          -760,
+          0
+        ],
+        [
+          -836,
+          0
+        ],
+        [
+          -836,
+          133
+        ],
+        [
+          -836,
+          167.5
+        ],
+        [
+          -1014.493,
+          167.5
+        ],
+        [
+          -1014.493,
+          178.091
+        ]
+      ],
+      "crossing_delay_s": 4,
+      "max_s": 40,
+      "status": "calculated only; proposed crosswalk at x=-836, native input not tested"
+    },
+    {
+      "id": "courier",
+      "title": "Дудо Пицца · курьер",
+      "points": [
+        [
+          -760,
+          0
+        ],
+        [
+          -836,
+          0
+        ],
+        [
+          -836,
+          133
+        ],
+        [
+          -836,
+          167.5
+        ],
+        [
+          -835.424,
+          167.5
+        ],
+        [
+          -835.424,
+          175.0
+        ]
+      ],
+      "crossing_delay_s": 4,
+      "max_s": 40,
+      "status": "calculated only; proposed crosswalk at x=-836, native input not tested"
+    },
+    {
+      "id": "factory",
+      "title": "Учебный цех",
+      "points": [
+        [
+          -760,
+          0
+        ],
+        [
+          -836,
+          0
+        ],
+        [
+          -836,
+          133
+        ],
+        [
+          -836,
+          167.5
+        ],
+        [
+          -774.406,
+          167.5
+        ],
+        [
+          -774.406,
+          177.321
+        ]
+      ],
+      "crossing_delay_s": 4,
+      "max_s": 40,
+      "status": "calculated only; proposed crosswalk at x=-836, native input not tested"
+    }
+  ],
+  "rail": [
+    {
+      "id": "RAIL",
+      "title": "Электричка · резерв",
+      "points": [
+        [
+          -5852,
+          -2432
+        ],
+        [
+          -1140,
+          -2432
+        ],
+        [
+          -1140,
+          -380
+        ],
+        [
+          -608,
+          -380
+        ]
+      ],
+      "phase": 6
+    },
+    {
+      "id": "RAIL2",
+      "title": "Электричка до посёлка",
+      "points": [
+        [
+          -1140,
+          -2432
+        ],
+        [
+          3116,
+          -2432
+        ],
+        [
+          3116,
+          -3952
+        ],
+        [
+          4940,
+          -3952
+        ],
+        [
+          4940,
+          -3572
+        ]
+      ],
+      "phase": 6
+    },
+    {
+      "id": "TR_DEPOT",
+      "title": "Служебный путь к депо",
+      "points": [
+        [
+          1672,
+          -1444
+        ],
+        [
+          2584,
+          -1444
+        ],
+        [
+          2584,
+          -1406
+        ]
+      ],
+      "phase": 4
+    },
+    {
+      "id": "TR_LINK",
+      "title": "Связь трамвайных колец с депо",
+      "points": [
+        [
+          -456,
+          -1064
+        ],
+        [
+          456,
+          -1064
+        ]
+      ],
+      "phase": 4
+    }
+  ],
+  "budget": {
+    "phone_triangles": 500000,
+    "pc_triangles": 1500000,
+    "actor_meshparts_reserve": 100,
+    "actor_triangles_reserve": 100000,
+    "npc_vehicles_server": 20,
+    "streaming_min_radius": 64,
+    "streaming_target_radius": 384
+  },
+  "render": {
+    "width": 3400,
+    "height": 2500,
+    "map_x": 85,
+    "map_y": 270,
+    "map_width": 2440,
+    "panel_x": 2600
+  },
+  "crossings": [
+    {
+      "point": [
+        -1140,
+        -1672
+      ],
+      "title": "ЖД над дорогой",
+      "kind": "rail_overpass"
+    },
+    {
+      "point": [
+        -1140,
+        -608
+      ],
+      "title": "ЖД над проспектом",
+      "kind": "rail_overpass"
+    },
+    {
+      "point": [
+        -1140,
+        -456
+      ],
+      "title": "Развести по высоте",
+      "kind": "rail_overpass"
+    },
+    {
+      "point": [
+        -1140,
+        -1216
+      ],
+      "title": "ЖД / трамвай",
+      "kind": "rail_overpass"
+    },
+    {
+      "point": [
+        2280,
+        2432
+      ],
+      "title": "Волжский мост",
+      "kind": "bridge"
+    },
+    {
+      "point": [
+        2280,
+        1368
+      ],
+      "title": "Набережная под мостом",
+      "kind": "bridge_overpass"
+    },
+    {
+      "point": [
+        0,
+        -1064
+      ],
+      "title": "Трамвай / дорога, сигнализация",
+      "kind": "tram_crossing"
+    },
+    {
+      "point": [
+        2280,
+        -1444
+      ],
+      "title": "Служебный трамвай / дорога",
+      "kind": "tram_crossing"
+    },
+    {
+      "point": [
+        1672,
+        -1368
+      ],
+      "title": "Трамвай / местная улица",
+      "kind": "tram_crossing"
+    },
+    {
+      "point": [
+        -1672,
+        -1368
+      ],
+      "title": "Трамвай / местная улица",
+      "kind": "tram_crossing"
+    }
+  ],
+  "drive_checks": [
+    {
+      "id": "center",
+      "title": "Через город по проспекту",
+      "points": [
+        [
+          -4560,
+          -608
+        ],
+        [
+          4560,
+          -608
+        ]
+      ],
+      "min_s": 90,
+      "max_s": 180
+    },
+    {
+      "id": "highway",
+      "title": "Выезд → Красный Яр",
+      "points": [
+        [
+          4560,
+          -608
+        ],
+        [
+          5700,
+          -608
+        ],
+        [
+          5700,
+          -2128
+        ],
+        [
+          4028,
+          -2128
+        ],
+        [
+          4028,
+          -2736
+        ],
+        [
+          4484,
+          -2736
+        ]
+      ],
+      "min_s": 0,
+      "max_s": 1000
+    }
+  ],
+  "water_stops": [
+    {
+      "title": "Речной вокзал",
+      "point": [
+        304,
+        1482
+      ],
+      "marker": "TODO_RiverStop_Center"
+    },
+    {
+      "title": "Другой берег",
+      "point": [
+        2280,
+        3496
+      ],
+      "marker": "TODO_RiverStop_FarBank"
+    }
+  ],
+  "plot_grid_stud": 0.5,
+  "source_measurement_note": "FBX bounds after part A, metres / 0.28. Native Palette names and import are NOT VERIFIED. Building parcels use 0.5 stud, road centres retain 38 stud.",
+  "built_locks": {
+    "station": {
+      "palette": "Vokzal_Samara",
+      "position": [
+        -760,
+        0,
+        -247
+      ],
+      "yaw_deg": 180,
+      "bounds_world_xz": [
+        -1030,
+        -342,
+        -490,
+        -152
+      ],
+      "front": "south +Z",
+      "unchanged": true
+    },
+    "frame_R2": {
+      "center_x": [
+        -1520,
+        -304
+      ],
+      "center_z": [
+        -456,
+        456
+      ],
+      "width": 38,
+      "asphalt": 24,
+      "sidewalk_each": 7
+    },
+    "Privokzalnaya": {
+      "id": "S0",
+      "tile_centres_x": [
+        -1292,
+        -190
+      ],
+      "tile_pitch": 38,
+      "axis_z": 152,
+      "physical_x_edges": [
+        -1311,
+        -171
+      ],
+      "total_width": 38,
+      "physical_z_edges": [
+        133,
+        171
+      ],
+      "east_frame_cross": [
+        -304,
+        152
+      ],
+      "cross_piece": "R2_Cross",
+      "native_baked_folder": "City/Roads/Baked_Stage1",
+      "original_pieces": "ServerStorage/_RoadPieces"
+    },
+    "road_lattice": {
+      "origin": [
+        -1520,
+        -456
+      ],
+      "pitch": 38
+    },
+    "source": "Explicit owner clarification, 11.11.2026; native place was not opened"
+  },
+  "typical_blocks": [
+    {
+      "id": "center",
+      "title": "Центр: фасады бок к боку",
+      "outer_block_stud": [
+        380,
+        228
+      ],
+      "road_total_width": 38,
+      "inner_courtyard_depth": 26,
+      "facade_setback": 2,
+      "model_mix": [
+        {
+          "palette": "Center_Merchant_Brick",
+          "count": 3,
+          "footprint": [
+            91.477,
+            50.876
+          ]
+        },
+        {
+          "palette": "Center_Merchant_Corner",
+          "count": 3,
+          "footprint": [
+            99.0,
+            66.5
+          ]
+        }
+      ],
+      "building_count": 6,
+      "approx_static_triangles": 58806.0,
+      "instruction": "Repeat these compact modules inside macro-districts; add planned inner R2 lanes before buildings. Do not populate every module in the first release."
+    },
+    {
+      "id": "residential",
+      "title": "Спальный квартал",
+      "outer_block_stud": [
+        228,
+        266
+      ],
+      "road_total_width": 38,
+      "inner_courtyard_depth": 38,
+      "facade_setback": 2,
+      "model_mix": [
+        {
+          "palette": "panel-9-121",
+          "count": 2,
+          "footprint": [
+            81.849,
+            79.551
+          ]
+        },
+        {
+          "palette": "panel-9-box",
+          "count": 2,
+          "footprint": [
+            63.295,
+            72.571
+          ]
+        }
+      ],
+      "building_count": 4,
+      "approx_static_triangles": 37396.0,
+      "instruction": "Repeat these compact modules inside macro-districts; add planned inner R2 lanes before buildings. Do not populate every module in the first release."
+    },
+    {
+      "id": "private",
+      "title": "Частный сектор",
+      "outer_block_stud": [
+        266,
+        152
+      ],
+      "road_total_width": 38,
+      "inner_courtyard_depth": 32,
+      "facade_setback": 2,
+      "model_mix": [
+        {
+          "palette": "Night_house_wood_gable",
+          "count": 4,
+          "footprint": [
+            35.714,
+            33.749
+          ]
+        },
+        {
+          "palette": "Night_house_brick",
+          "count": 4,
+          "footprint": [
+            45.405,
+            36.982
+          ]
+        }
+      ],
+      "building_count": 8,
+      "approx_static_triangles": 53932.0,
+      "instruction": "Repeat these compact modules inside macro-districts; add planned inner R2 lanes before buildings. Do not populate every module in the first release."
+    }
+  ],
+  "macro_block_fit": [
+    {
+      "road_loop": "LU1",
+      "inner_envelope_stud": [
+        1178,
+        874
+      ],
+      "typical_module_capacity": {
+        "center": 9,
+        "residential": 15,
+        "private": 20
+      },
+      "meaning": "capacity reserve, NOT an order to build all houses; internal streets needed",
+      "built_lock": true
+    },
+    {
+      "road_loop": "LU2",
+      "inner_envelope_stud": [
+        1178,
+        874
+      ],
+      "typical_module_capacity": {
+        "center": 9,
+        "residential": 15,
+        "private": 20
+      },
+      "meaning": "capacity reserve, NOT an order to build all houses; internal streets needed",
+      "built_lock": false
+    },
+    {
+      "road_loop": "LU3",
+      "inner_envelope_stud": [
+        1178,
+        874
+      ],
+      "typical_module_capacity": {
+        "center": 9,
+        "residential": 15,
+        "private": 20
+      },
+      "meaning": "capacity reserve, NOT an order to build all houses; internal streets needed",
+      "built_lock": false
+    },
+    {
+      "road_loop": "LU4",
+      "inner_envelope_stud": [
+        1178,
+        874
+      ],
+      "typical_module_capacity": {
+        "center": 9,
+        "residential": 15,
+        "private": 20
+      },
+      "meaning": "capacity reserve, NOT an order to build all houses; internal streets needed",
+      "built_lock": false
+    },
+    {
+      "road_loop": "LU5",
+      "inner_envelope_stud": [
+        1178,
+        874
+      ],
+      "typical_module_capacity": {
+        "center": 9,
+        "residential": 15,
+        "private": 20
+      },
+      "meaning": "capacity reserve, NOT an order to build all houses; internal streets needed",
+      "built_lock": false
+    },
+    {
+      "road_loop": "LU6",
+      "inner_envelope_stud": [
+        1178,
+        874
+      ],
+      "typical_module_capacity": {
+        "center": 9,
+        "residential": 15,
+        "private": 20
+      },
+      "meaning": "capacity reserve, NOT an order to build all houses; internal streets needed",
+      "built_lock": false
+    },
+    {
+      "road_loop": "LU7",
+      "inner_envelope_stud": [
+        1178,
+        874
+      ],
+      "typical_module_capacity": {
+        "center": 9,
+        "residential": 15,
+        "private": 20
+      },
+      "meaning": "capacity reserve, NOT an order to build all houses; internal streets needed",
+      "built_lock": false
+    },
+    {
+      "road_loop": "LU8",
+      "inner_envelope_stud": [
+        1178,
+        874
+      ],
+      "typical_module_capacity": {
+        "center": 9,
+        "residential": 15,
+        "private": 20
+      },
+      "meaning": "capacity reserve, NOT an order to build all houses; internal streets needed",
+      "built_lock": false
+    },
+    {
+      "road_loop": "LU9",
+      "inner_envelope_stud": [
+        1178,
+        874
+      ],
+      "typical_module_capacity": {
+        "center": 9,
+        "residential": 15,
+        "private": 20
+      },
+      "meaning": "capacity reserve, NOT an order to build all houses; internal streets needed",
+      "built_lock": false
+    }
+  ],
+  "first_block": {
+    "version": 2,
+    "reference": "built station / built R2 frame and S0 are immovable",
+    "placements": [
+      {
+        "palette": "Vokzal_Samara",
+        "category": "buildings",
+        "bounds_local_xz": [
+          -270,
+          -95,
+          270,
+          95
+        ],
+        "dimensions_stud_y_up": [
+          540,
+          360.0,
+          190
+        ],
+        "triangles": 16184,
+        "parts": 38,
+        "fbx_sha256": "04d282dfd218675fe5dc800f9758360dc20a283d4be32c6c909358c27fb0556c",
+        "id": "ST",
+        "plot": "ST",
+        "position": [
+          -760,
+          0,
+          -247
+        ],
+        "yaw_deg": 180,
+        "facade": "юг +Z → Привокзальная / площадь",
+        "bounds_world_xz": [
+          -1030.0,
+          -342.0,
+          -490.0,
+          -152.0
+        ],
+        "built": true,
+        "entry_world": [
+          -825.0,
+          0.8,
+          -207.0
+        ]
+      },
+      {
+        "palette": "Center_Merchant_Brick",
+        "category": "buildings",
+        "bounds_local_xz": [
+          -45.738,
+          -24.009,
+          45.738,
+          26.866
+        ],
+        "dimensions_stud_y_up": [
+          91.477,
+          32.842,
+          50.876
+        ],
+        "triangles": 14584,
+        "parts": 40,
+        "fbx_sha256": "ae87f01fc243db98a15d182fbab7874ad12ce2d44c01fa4bcbe9fdbdca6ef5a8",
+        "id": "PH",
+        "plot": "PH",
+        "position": [
+          -1014.262,
+          0,
+          199.866
+        ],
+        "yaw_deg": 180,
+        "facade": "север −Z → Привокзальная",
+        "bounds_world_xz": [
+          -1060.0,
+          173.0,
+          -968.524,
+          223.875
+        ],
+        "built": false,
+        "brand": "Связист",
+        "frontage_setback_stud": 2,
+        "frontage_reference": "outer occupied facade/portico/canopy; building-door plane may be recessed",
+        "entry_world": [
+          -1014.493,
+          0.5,
+          178.091
+        ]
+      },
+      {
+        "palette": "Center_Bank",
+        "category": "buildings",
+        "bounds_local_xz": [
+          -43.55,
+          -36.65,
+          43.55,
+          39.507
+        ],
+        "dimensions_stud_y_up": [
+          87.1,
+          29.012,
+          76.157
+        ],
+        "triangles": 14510,
+        "parts": 63,
+        "fbx_sha256": "d5f28df5ad6a27c824bd194473749d771000303d9b1bd790172090a2febea25a",
+        "id": "BN",
+        "plot": "BN",
+        "position": [
+          -922.974,
+          0,
+          212.507
+        ],
+        "yaw_deg": 180,
+        "facade": "север −Z → Привокзальная",
+        "bounds_world_xz": [
+          -966.524,
+          173.0,
+          -879.424,
+          249.157
+        ],
+        "built": false,
+        "brand": "Сбор",
+        "frontage_setback_stud": 2,
+        "frontage_reference": "outer occupied facade/portico/canopy; building-door plane may be recessed",
+        "entry_world": [
+          -923.224,
+          0.5,
+          191.857
+        ]
+      },
+      {
+        "palette": "DudoPizza",
+        "category": "buildings",
+        "bounds_local_xz": [
+          -42.0,
+          -24.5,
+          42.0,
+          24.5
+        ],
+        "dimensions_stud_y_up": [
+          84.0,
+          23.214,
+          49.0
+        ],
+        "triangles": 1094,
+        "parts": 30,
+        "fbx_sha256": "65a74e75511be7717898bcf3f22178f5f5388d71a77edb091a76d63b7a24e482",
+        "id": "CU",
+        "plot": "CU",
+        "position": [
+          -835.424,
+          0,
+          197.5
+        ],
+        "yaw_deg": 0,
+        "facade": "север −Z → Привокзальная",
+        "bounds_world_xz": [
+          -877.424,
+          173.0,
+          -793.424,
+          222.0
+        ],
+        "built": false,
+        "brand": "Дудо Пицца",
+        "frontage_setback_stud": 2,
+        "frontage_reference": "outer occupied facade/portico/canopy; building-door plane may be recessed",
+        "entry_world": [
+          -835.424,
+          0.5,
+          175.0
+        ]
+      },
+      {
+        "palette": "Factory_Workshop",
+        "category": "buildings",
+        "bounds_local_xz": [
+          -22.375,
+          -18.75,
+          22.375,
+          18.75
+        ],
+        "dimensions_stud_y_up": [
+          44.75,
+          24.446,
+          37.5
+        ],
+        "triangles": 21363,
+        "parts": 33,
+        "fbx_sha256": "b7d19d3d115b304a4baf60c451b19e45f26c1d593e2de45ab9c921bfd5516aed",
+        "id": "FW",
+        "plot": "FW",
+        "position": [
+          -769.049,
+          0,
+          191.75
+        ],
+        "yaw_deg": 180,
+        "facade": "север −Z → Привокзальная",
+        "bounds_world_xz": [
+          -791.424,
+          173.0,
+          -746.674,
+          210.5
+        ],
+        "built": false,
+        "brand": "Учебный цех",
+        "frontage_setback_stud": 2,
+        "frontage_reference": "outer occupied facade/portico/canopy; building-door plane may be recessed",
+        "entry_world": [
+          -774.406,
+          0.5,
+          177.321
+        ]
+      },
+      {
+        "palette": "khrushchevka-small",
+        "category": "buildings",
+        "bounds_local_xz": [
+          -16.339,
+          -24.417,
+          16.339,
+          27.893
+        ],
+        "dimensions_stud_y_up": [
+          32.679,
+          27.983,
+          52.311
+        ],
+        "triangles": 5761,
+        "parts": 30,
+        "fbx_sha256": "84d914d35724c04b30bfba5f5296b71fab7ef50ba89ce5402bd0f32c743ac194",
+        "id": "DO",
+        "plot": "DO",
+        "position": [
+          -728.335,
+          0,
+          200.893
+        ],
+        "yaw_deg": 180,
+        "facade": "север −Z → Привокзальная",
+        "bounds_world_xz": [
+          -744.674,
+          173.0,
+          -711.996,
+          225.31
+        ],
+        "built": false,
+        "brand": "Общежитие",
+        "frontage_setback_stud": 2,
+        "frontage_reference": "outer occupied facade/portico/canopy; building-door plane may be recessed",
+        "entry_world": [
+          -728.335,
+          0.5,
+          176.75
+        ]
+      }
+    ],
+    "decor": [
+      {
+        "id": "D001",
+        "palette": "Tree_Birch",
+        "position": [
+          -1010,
+          0,
+          -36
+        ],
+        "yaw_deg": 0,
+        "group": "tree_island",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D002",
+        "palette": "Tree_Birch",
+        "position": [
+          -992,
+          0,
+          -20
+        ],
+        "yaw_deg": 0,
+        "group": "tree_island",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D003",
+        "palette": "Tree_Birch",
+        "position": [
+          -1006,
+          0,
+          -2
+        ],
+        "yaw_deg": 0,
+        "group": "tree_island",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D004",
+        "palette": "Bush_Round",
+        "position": [
+          -988,
+          0,
+          6
+        ],
+        "yaw_deg": 0,
+        "group": "tree_island",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D005",
+        "palette": "Tree_Birch",
+        "position": [
+          -560,
+          0,
+          -36
+        ],
+        "yaw_deg": 0,
+        "group": "tree_island",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D006",
+        "palette": "Tree_Birch",
+        "position": [
+          -542,
+          0,
+          -20
+        ],
+        "yaw_deg": 0,
+        "group": "tree_island",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D007",
+        "palette": "Tree_Birch",
+        "position": [
+          -556,
+          0,
+          -2
+        ],
+        "yaw_deg": 0,
+        "group": "tree_island",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D008",
+        "palette": "Bush_Round",
+        "position": [
+          -538,
+          0,
+          6
+        ],
+        "yaw_deg": 0,
+        "group": "tree_island",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D009",
+        "palette": "Night_bench_park",
+        "position": [
+          -968,
+          0,
+          -55
+        ],
+        "yaw_deg": 0,
+        "group": "plaza",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D010",
+        "palette": "Night_bench_park",
+        "position": [
+          -968,
+          0,
+          35
+        ],
+        "yaw_deg": 180,
+        "group": "plaza",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D011",
+        "palette": "Night_soviet_bin",
+        "position": [
+          -958,
+          0,
+          -55
+        ],
+        "yaw_deg": 0,
+        "group": "plaza",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D012",
+        "palette": "Night_bench_park",
+        "position": [
+          -592,
+          0,
+          -55
+        ],
+        "yaw_deg": 0,
+        "group": "plaza",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D013",
+        "palette": "Night_bench_park",
+        "position": [
+          -592,
+          0,
+          35
+        ],
+        "yaw_deg": 180,
+        "group": "plaza",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D014",
+        "palette": "Night_soviet_bin",
+        "position": [
+          -582,
+          0,
+          -55
+        ],
+        "yaw_deg": 0,
+        "group": "plaza",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D015",
+        "palette": "street_lamp_01",
+        "position": [
+          -1254,
+          0,
+          124
+        ],
+        "yaw_deg": 0,
+        "group": "north_sidewalk",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D016",
+        "palette": "street_lamp_01",
+        "position": [
+          -1140,
+          0,
+          124
+        ],
+        "yaw_deg": 0,
+        "group": "north_sidewalk",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D017",
+        "palette": "street_lamp_01",
+        "position": [
+          -1026,
+          0,
+          124
+        ],
+        "yaw_deg": 0,
+        "group": "north_sidewalk",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D018",
+        "palette": "street_lamp_01",
+        "position": [
+          -912,
+          0,
+          124
+        ],
+        "yaw_deg": 0,
+        "group": "north_sidewalk",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D019",
+        "palette": "street_lamp_01",
+        "position": [
+          -798,
+          0,
+          124
+        ],
+        "yaw_deg": 0,
+        "group": "north_sidewalk",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D020",
+        "palette": "street_lamp_01",
+        "position": [
+          -684,
+          0,
+          124
+        ],
+        "yaw_deg": 0,
+        "group": "north_sidewalk",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D021",
+        "palette": "street_lamp_01",
+        "position": [
+          -570,
+          0,
+          124
+        ],
+        "yaw_deg": 0,
+        "group": "north_sidewalk",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D022",
+        "palette": "street_lamp_01",
+        "position": [
+          -456,
+          0,
+          124
+        ],
+        "yaw_deg": 0,
+        "group": "north_sidewalk",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D023",
+        "palette": "street_lamp_01",
+        "position": [
+          -1026,
+          0,
+          178
+        ],
+        "yaw_deg": 180,
+        "group": "south_sidewalk",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D024",
+        "palette": "street_lamp_01",
+        "position": [
+          -950,
+          0,
+          178
+        ],
+        "yaw_deg": 180,
+        "group": "south_sidewalk",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D025",
+        "palette": "street_lamp_01",
+        "position": [
+          -874,
+          0,
+          178
+        ],
+        "yaw_deg": 180,
+        "group": "south_sidewalk",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D026",
+        "palette": "street_lamp_01",
+        "position": [
+          -798,
+          0,
+          178
+        ],
+        "yaw_deg": 180,
+        "group": "south_sidewalk",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D027",
+        "palette": "street_lamp_01",
+        "position": [
+          -722,
+          0,
+          178
+        ],
+        "yaw_deg": 180,
+        "group": "south_sidewalk",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D028",
+        "palette": "street_lamp_01",
+        "position": [
+          -646,
+          0,
+          178
+        ],
+        "yaw_deg": 180,
+        "group": "south_sidewalk",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D029",
+        "palette": "street_lamp_01",
+        "position": [
+          -570,
+          0,
+          178
+        ],
+        "yaw_deg": 180,
+        "group": "south_sidewalk",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D030",
+        "palette": "street_lamp_01",
+        "position": [
+          -456,
+          0,
+          178
+        ],
+        "yaw_deg": 180,
+        "group": "south_sidewalk",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D031",
+        "palette": "Night_bus_stop_russian",
+        "position": [
+          -1102,
+          0,
+          118
+        ],
+        "yaw_deg": 0,
+        "group": "bus_stop",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D032",
+        "palette": "Night_soviet_bin",
+        "position": [
+          -1084,
+          0,
+          122
+        ],
+        "yaw_deg": 0,
+        "group": "bus_stop",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D033",
+        "palette": "Tree_Birch",
+        "position": [
+          -985,
+          0,
+          287
+        ],
+        "yaw_deg": 0,
+        "group": "rear_courtyard",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D034",
+        "palette": "Tree_Birch",
+        "position": [
+          -933,
+          0,
+          287
+        ],
+        "yaw_deg": 0,
+        "group": "rear_courtyard",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D035",
+        "palette": "Tree_Birch",
+        "position": [
+          -881,
+          0,
+          287
+        ],
+        "yaw_deg": 0,
+        "group": "rear_courtyard",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D036",
+        "palette": "Night_bench_park",
+        "position": [
+          -966,
+          0,
+          269
+        ],
+        "yaw_deg": 180,
+        "group": "rear_courtyard",
+        "status": "proposed; verify pivots/native collisions"
+      },
+      {
+        "id": "D037",
+        "palette": "Night_bench_park",
+        "position": [
+          -906,
+          0,
+          269
+        ],
+        "yaw_deg": 180,
+        "group": "rear_courtyard",
+        "status": "proposed; verify pivots/native collisions"
+      }
+    ],
+    "parking": [
+      {
+        "id": "P1",
+        "kind": "parking_bay",
+        "position": [
+          -1000,
+          0,
+          310
+        ],
+        "yaw_deg": 0,
+        "size_stud": [
+          10,
+          18
+        ],
+        "purpose": "customer / staff",
+        "construction": "own flat markings; do not cut native road slab"
+      },
+      {
+        "id": "P2",
+        "kind": "parking_bay",
+        "position": [
+          -988,
+          0,
+          310
+        ],
+        "yaw_deg": 0,
+        "size_stud": [
+          10,
+          18
+        ],
+        "purpose": "customer / staff",
+        "construction": "own flat markings; do not cut native road slab"
+      },
+      {
+        "id": "P3",
+        "kind": "parking_bay",
+        "position": [
+          -976,
+          0,
+          310
+        ],
+        "yaw_deg": 0,
+        "size_stud": [
+          10,
+          18
+        ],
+        "purpose": "customer / staff",
+        "construction": "own flat markings; do not cut native road slab"
+      },
+      {
+        "id": "P4",
+        "kind": "parking_bay",
+        "position": [
+          -964,
+          0,
+          310
+        ],
+        "yaw_deg": 0,
+        "size_stud": [
+          10,
+          18
+        ],
+        "purpose": "customer / staff",
+        "construction": "own flat markings; do not cut native road slab"
+      },
+      {
+        "id": "P5",
+        "kind": "parking_bay",
+        "position": [
+          -952,
+          0,
+          310
+        ],
+        "yaw_deg": 0,
+        "size_stud": [
+          10,
+          18
+        ],
+        "purpose": "customer / staff",
+        "construction": "own flat markings; do not cut native road slab"
+      },
+      {
+        "id": "P6",
+        "kind": "parking_bay",
+        "position": [
+          -940,
+          0,
+          310
+        ],
+        "yaw_deg": 0,
+        "size_stud": [
+          10,
+          18
+        ],
+        "purpose": "customer / staff",
+        "construction": "own flat markings; do not cut native road slab"
+      }
+    ],
+    "spawn": [
+      -760,
+      0,
+      0
+    ],
+    "courtyard": {
+      "rect": [
+        -1060,
+        250,
+        -686,
+        330
+      ],
+      "pedestrian_strip_z": [
+        250,
+        262
+      ],
+      "parking_z": [
+        299,
+        321
+      ],
+      "loading_aisle_z": [
+        279,
+        297
+      ],
+      "note": "Rear common yard. Keep passage from Lolo three rear moped spaces to west aisle; no box collider around whole buildings."
+    },
+    "crosswalks": [
+      {
+        "center": [
+          -836,
+          152
+        ],
+        "width": 8,
+        "across_z": [
+          133,
+          171
+        ],
+        "status": "new proposed surface marking, built road position unchanged"
+      }
+    ],
+    "track_strip": {
+      "rect": [
+        -1030,
+        -380,
+        -490,
+        -342
+      ],
+      "width": 38,
+      "proposed_local_track_axis_z": -361,
+      "status": "proposal inside reserved strip; global phase-6 rail axis remains z=-380 and requires transition design; no built track claimed"
+    },
+    "open_reserves": [
+      {
+        "rect": [
+          -1499,
+          -323,
+          -1070,
+          130
+        ],
+        "purpose": "landscape / future infill within existing frame"
+      },
+      {
+        "rect": [
+          -680,
+          -130,
+          -325,
+          130
+        ],
+        "purpose": "east landscape / future city frontage"
+      }
+    ],
+    "studio_placement_tested": false
+  },
+  "v2_change_log": [
+    "World, Volga, bridge, existing major roads and X1-X5 reserves preserved exactly.",
+    "Built station and LU1 fixed; S0 east centre corrected to -190 from owner edge clarification.",
+    "Measured parcels use 0.5-stud grid independently of road centre grid 38.",
+    "First active row has 2-stud occupied facade/portico setback and shared courtyards.",
+    "Other macro-loops remain expansion envelopes; typical smaller modules and access lanes set actual future density."
+  ]
+}

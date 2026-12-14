@@ -1,0 +1,287 @@
+{
+  "name": "HandBuiltTest",
+  "tree": {
+    "$className": "DataModel",
+    "Lighting": {
+      "$className": "Lighting",
+      "$properties": {
+        "LightingStyle": "Soft",
+        "GlobalShadows": true,
+        "PrioritizeLightingQuality": false
+      }
+    },
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "Shared": {
+        "$className": "Folder",
+        "$path": "src/shared"
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "Server": {
+        "$path": "src/server"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "Client": {
+          "$path": "src/client"
+        }
+      }
+    },
+    "TextChatService": {
+      "$className": "TextChatService",
+      "$ignoreUnknownInstances": true,
+      "$properties": {
+        "ChatVersion": "TextChatService",
+        "CreateDefaultCommands": true,
+        "CreateDefaultTextChannels": true
+      },
+      "ChatWindowConfiguration": {
+        "$className": "ChatWindowConfiguration",
+        "$properties": {
+          "Enabled": true,
+          "HorizontalAlignment": "Left",
+          "VerticalAlignment": "Top",
+          "WidthScale": 0.75,
+          "HeightScale": 0.75
+        }
+      },
+      "ChatInputBarConfiguration": {
+        "$className": "ChatInputBarConfiguration",
+        "$properties": {
+          "Enabled": true
+        }
+      }
+    },
+    "Workspace": {
+      "$className": "Workspace",
+      "$properties": {
+        "StreamingEnabled": true,
+        "StreamingMinRadius": 64,
+        "StreamingTargetRadius": 256,
+        "StreamOutBehavior": "Opportunistic",
+        "ModelStreamingBehavior": "Improved"
+      },
+      "$ignoreUnknownInstances": true,
+      "City": {
+        "$className": "Model",
+        "Roads": {
+          "$className": "Folder",
+          "StationStreet": {"$className": "Part", "$properties": {"Anchored": true, "Size": [320, 0.6, 24], "CFrame": [0, -0.3, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Color": [0.28, 0.29, 0.3]}},
+          "NorthStreet": {"$className": "Part", "$properties": {"Anchored": true, "Size": [320, 0.6, 24], "CFrame": [0, -0.3, -90, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Color": [0.28, 0.29, 0.3]}},
+          "CrossStreet": {"$className": "Part", "$properties": {"Anchored": true, "Size": [18, 0.6, 180], "CFrame": [85, -0.09, -45, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Color": [0.28, 0.29, 0.3]}},
+          "T6_Straight_1": {
+            "$className": "Model",
+            "Bed": {"$className": "Part", "$properties": {"Anchored": true, "Size": [40, 0.6, 9], "CFrame": [-100, -0.08, -42, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Color": [0.46, 0.43, 0.37]}},
+            "RailA": {"$className": "Part", "$properties": {"Anchored": true, "Size": [40, 0.16, 0.29], "CFrame": [-100, 0.29, -44.8, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Color": [0.62, 0.62, 0.63]}, "$attributes": {"MapRoad": false}},
+            "RailB": {"$className": "Part", "$properties": {"Anchored": true, "Size": [40, 0.16, 0.29], "CFrame": [-100, 0.29, -39.2, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Color": [0.62, 0.62, 0.63]}, "$attributes": {"MapRoad": false}}
+          },
+          "T6_Stop_2": {
+            "$className": "Model",
+            "Bed": {"$className": "Part", "$properties": {"Anchored": true, "Size": [40, 0.6, 9], "CFrame": [-60, -0.08, -42, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Color": [0.46, 0.43, 0.37]}},
+            "RailA": {"$className": "Part", "$properties": {"Anchored": true, "Size": [40, 0.16, 0.29], "CFrame": [-60, 0.29, -44.8, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Color": [0.62, 0.62, 0.63]}, "$attributes": {"MapRoad": false}},
+            "RailB": {"$className": "Part", "$properties": {"Anchored": true, "Size": [40, 0.16, 0.29], "CFrame": [-60, 0.29, -39.2, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Color": [0.62, 0.62, 0.63]}, "$attributes": {"MapRoad": false}},
+            "Platform": {"$className": "Part", "$properties": {"Anchored": true, "Size": [30, 1, 7], "CFrame": [-60, 0.03, -33.5, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Color": [0.66, 0.64, 0.58]}, "$attributes": {"MapRoad": false}}
+          },
+          "T6_Straight_3": {
+            "$className": "Model",
+            "Bed": {"$className": "Part", "$properties": {"Anchored": true, "Size": [40, 0.6, 9], "CFrame": [-20, -0.08, -42, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Color": [0.46, 0.43, 0.37]}},
+            "RailA": {"$className": "Part", "$properties": {"Anchored": true, "Size": [40, 0.16, 0.29], "CFrame": [-20, 0.29, -44.8, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Color": [0.62, 0.62, 0.63]}, "$attributes": {"MapRoad": false}},
+            "RailB": {"$className": "Part", "$properties": {"Anchored": true, "Size": [40, 0.16, 0.29], "CFrame": [-20, 0.29, -39.2, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Color": [0.62, 0.62, 0.63]}, "$attributes": {"MapRoad": false}}
+          },
+          "T6_Straight_4": {
+            "$className": "Model",
+            "Bed": {"$className": "Part", "$properties": {"Anchored": true, "Size": [40, 0.6, 9], "CFrame": [20, -0.08, -42, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Color": [0.46, 0.43, 0.37]}},
+            "RailA": {"$className": "Part", "$properties": {"Anchored": true, "Size": [40, 0.16, 0.29], "CFrame": [20, 0.29, -44.8, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Color": [0.62, 0.62, 0.63]}, "$attributes": {"MapRoad": false}},
+            "RailB": {"$className": "Part", "$properties": {"Anchored": true, "Size": [40, 0.16, 0.29], "CFrame": [20, 0.29, -39.2, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Color": [0.62, 0.62, 0.63]}, "$attributes": {"MapRoad": false}}
+          },
+          "T6_Stop_5": {
+            "$className": "Model",
+            "Bed": {"$className": "Part", "$properties": {"Anchored": true, "Size": [40, 0.6, 9], "CFrame": [60, -0.08, -42, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Color": [0.46, 0.43, 0.37]}},
+            "RailA": {"$className": "Part", "$properties": {"Anchored": true, "Size": [40, 0.16, 0.29], "CFrame": [60, 0.29, -44.8, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Color": [0.62, 0.62, 0.63]}, "$attributes": {"MapRoad": false}},
+            "RailB": {"$className": "Part", "$properties": {"Anchored": true, "Size": [40, 0.16, 0.29], "CFrame": [60, 0.29, -39.2, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Color": [0.62, 0.62, 0.63]}, "$attributes": {"MapRoad": false}},
+            "Platform": {"$className": "Part", "$properties": {"Anchored": true, "Size": [30, 1, 7], "CFrame": [60, 0.03, -33.5, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Color": [0.66, 0.64, 0.58]}, "$attributes": {"MapRoad": false}}
+          },
+          "T6_Straight_6": {
+            "$className": "Model",
+            "Bed": {"$className": "Part", "$properties": {"Anchored": true, "Size": [40, 0.6, 9], "CFrame": [100, -0.08, -42, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Color": [0.46, 0.43, 0.37]}},
+            "RailA": {"$className": "Part", "$properties": {"Anchored": true, "Size": [40, 0.16, 0.29], "CFrame": [100, 0.29, -44.8, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Color": [0.62, 0.62, 0.63]}, "$attributes": {"MapRoad": false}},
+            "RailB": {"$className": "Part", "$properties": {"Anchored": true, "Size": [40, 0.16, 0.29], "CFrame": [100, 0.29, -39.2, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Color": [0.62, 0.62, 0.63]}, "$attributes": {"MapRoad": false}}
+          }
+        },
+        "Ground": {"$className": "Part", "$properties": {"Anchored": true, "Size": [520, 2, 400], "CFrame": [0, -1.6, -30, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Color": [0.39, 0.47, 0.34]}},
+        "Center": {
+          "$className": "Folder",
+          "StationBox": {"$className": "Part", "$properties": {"Anchored": true, "Size": [32, 12, 14], "CFrame": [-28, 6, 34, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Color": [0.7, 0.6, 0.47]}},
+          "WorkshopBox": {"$className": "Part", "$properties": {"Anchored": true, "Size": [32, 10, 14], "CFrame": [17, 5, 34, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Color": [0.62, 0.58, 0.52]}}
+        },
+        "Doors": {
+          "$className": "Folder",
+          "TODO_Station_Entrance": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-28, 1.8, 24, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"InteriorId": "Station", "Label": "Вокзал"}},
+          "TODO_Workshop_Entrance": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [17, 1.8, 24, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"InteriorId": "Workshop", "Label": "Учебный цех"}},
+          "TODO_Bank_Entrance": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-65, 1.8, 15, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"InteriorId": "Bank", "Label": "Сбор"}},
+          "TODO_Pizzeria_Entrance": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [44, 1.8, 15, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"InteriorId": "Pizzeria", "Label": "Дудо Пицца"}},
+          "TODO_PhoneShop_Entrance": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [65, 1.8, 15, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"InteriorId": "PhoneShop", "Label": "Связист"}},
+          "TODO_Dormitory_Entrance": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-98, 1.8, 15, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"InteriorId": "Dormitory", "Label": "Общежитие"}}
+        },
+        "Markers": {
+          "$className": "Folder",
+          "Spawn": {
+            "$className": "Folder",
+            "StationSquare": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-20, 0.2, 16, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}}
+          },
+          "Desk": {
+            "$className": "Folder",
+            "Tram": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-99, 1.6, -22, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Id": "Tram", "Label": "Водитель трамвая"}},
+            "Garage": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [10, 1.6, -15, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Id": "Garage", "Label": "Гараж"}},
+            "Dealer": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [28, 1.6, -15, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Id": "Dealer", "Label": "Автосалон"}},
+            "Fuel": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [52, 1.6, -16, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Id": "Fuel", "Label": "АЗС"}},
+            "Impound": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [72, 1.6, -16, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Id": "Impound", "Label": "Штрафстоянка"}},
+            "School": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [95, 1.6, 15, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Id": "School", "Label": "Автошкола"}},
+            "Taxi": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-130, 1.6, -18, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Id": "Taxi", "Label": "Таксопарк"}},
+            "CarCourier": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-110, 1.6, 16, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Id": "CarCourier", "Label": "Автокурьер"}},
+            "Sanitation": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-115, 1.6, -66, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Id": "Sanitation", "Label": "Коммунальная служба"}},
+            "Bus": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-85, 1.6, -68, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Id": "Bus", "Label": "Автобусный парк"}},
+            "Minibus": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-55, 1.6, -68, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Id": "Minibus", "Label": "Маршрутка"}},
+            "Trolley": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-25, 1.6, -68, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Id": "Trolley", "Label": "Троллейбусное депо"}},
+            "Postal": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [0, 1.6, -68, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Id": "Postal", "Label": "Почта"}},
+            "Mechanic": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [38, 1.6, -70, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Id": "Mechanic", "Label": "Мастерская"}},
+            "Construction": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [64, 1.6, -68, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Id": "Construction", "Label": "Стройка"}}
+          },
+          "Station": {
+            "$className": "Folder",
+            "PostalSorting": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-10, 1.3, -58, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Job": "Postal", "Id": "Sorting"}},
+            "PostalRegistry": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-10, 1.3, -54, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Job": "Postal", "Id": "Registry"}},
+            "MechanicDiagnostic": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [23, 1.3, -58, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Job": "Mechanic", "Id": "Diagnostic"}},
+            "MechanicParts": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [23, 1.3, -54, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Job": "Mechanic", "Id": "Parts"}},
+            "MechanicRepair": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [23, 1.3, -50, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Job": "Mechanic", "Id": "Repair"}},
+            "ConstructionMaterials": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [56, 1.3, -58, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Job": "Construction", "Id": "Materials"}},
+            "ConstructionAssembly": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [56, 1.3, -54, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Job": "Construction", "Id": "Assembly"}},
+            "ConstructionInspection": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [56, 1.3, -50, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Job": "Construction", "Id": "Inspection"}},
+            "Dealervolna": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [89, 1.3, -58, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Job": "Dealer", "Id": "volna"}}
+          },
+          "Address": {
+            "$className": "Folder",
+            "Depot1": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-60, 1.2, -6, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Job": "Depot", "Id": "Depot1", "Label": "Адрес 1"}},
+            "Depot2": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [0, 1.2, -6, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Job": "Depot", "Id": "Depot2", "Label": "Адрес 2"}},
+            "Depot3": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [65, 1.2, -6, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Job": "Depot", "Id": "Depot3", "Label": "Адрес 3"}},
+            "Postal1": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-60, 1.2, -22, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Job": "Postal", "Id": "Postal1", "Label": "Адрес 1"}},
+            "Postal2": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [0, 1.2, -22, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Job": "Postal", "Id": "Postal2", "Label": "Адрес 2"}},
+            "Postal3": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [65, 1.2, -22, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Job": "Postal", "Id": "Postal3", "Label": "Адрес 3"}},
+            "CarCourier1": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-60, 1.2, -38, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Job": "CarCourier", "Id": "CarCourier1", "Label": "Адрес 1"}},
+            "CarCourier2": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [0, 1.2, -38, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Job": "CarCourier", "Id": "CarCourier2", "Label": "Адрес 2"}},
+            "CarCourier3": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [65, 1.2, -38, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Job": "CarCourier", "Id": "CarCourier3", "Label": "Адрес 3"}},
+            "Sanitation1": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-60, 1.2, -54, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Job": "Sanitation", "Id": "Sanitation1", "Label": "Адрес 1"}},
+            "Sanitation2": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [0, 1.2, -54, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Job": "Sanitation", "Id": "Sanitation2", "Label": "Адрес 2"}},
+            "Sanitation3": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [65, 1.2, -54, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Job": "Sanitation", "Id": "Sanitation3", "Label": "Адрес 3"}},
+            "Taxi1": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-60, 1.2, -70, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Job": "Taxi", "Id": "Taxi1", "Label": "Адрес 1"}},
+            "Taxi2": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [0, 1.2, -70, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Job": "Taxi", "Id": "Taxi2", "Label": "Адрес 2"}},
+            "Taxi3": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [65, 1.2, -70, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Job": "Taxi", "Id": "Taxi3", "Label": "Адрес 3"}}
+          },
+          "Parking": {
+            "$className": "Folder",
+            "Tram": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-109, 3.5, -42, 0, 0, -1, 0, 1, 0, 1, 0, 0], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Kind": "Tram", "Id": "Bay01"}},
+            "Bus": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-90, 3.3, 52, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Kind": "Bus", "Id": "Bay01"}},
+            "Minibus": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-65, 3.3, 52, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Kind": "Minibus", "Id": "Bay01"}},
+            "Trolley": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-40, 3.3, 52, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Kind": "Trolley", "Id": "Bay01"}},
+            "Taxi": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-15, 3.3, 52, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Kind": "Taxi", "Id": "Bay01"}},
+            "Work": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [10, 3.3, 52, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Kind": "Work", "Id": "Bay01"}},
+            "Personal": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-115, 3.3, 72, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Kind": "Personal", "Id": "Bay01"}},
+            "Training": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-90, 3.3, 72, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Kind": "Training", "Id": "Bay01"}},
+            "Dealer": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-65, 3.3, 72, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Kind": "Dealer", "Id": "Bay01"}},
+            "CarCourier": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-40, 3.3, 72, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Kind": "CarCourier", "Id": "Bay01"}},
+            "Sanitation": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-15, 3.3, 72, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Kind": "Sanitation", "Id": "Bay01"}},
+            "Impound": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [10, 3.3, 72, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Kind": "Impound", "Id": "Bay01"}}
+          },
+          "Waypoint": {
+            "$className": "Folder",
+            "Tram1": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-120, 0.4, -42, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "Tram", "Order": 1}},
+            "Tram2": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-60, 0.4, -42, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "Tram", "Order": 2}},
+            "Tram3": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [0, 0.4, -42, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "Tram", "Order": 3}},
+            "Tram4": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [60, 0.4, -42, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "Tram", "Order": 4}},
+            "Tram5": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [120, 0.4, -42, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "Tram", "Order": 5}},
+            "Bus1": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-120, 0.4, -90, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "Bus", "Order": 1}},
+            "Bus2": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-60, 0.4, -90, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "Bus", "Order": 2}},
+            "Bus3": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [0, 0.4, -90, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "Bus", "Order": 3}},
+            "Bus4": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [60, 0.4, -90, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "Bus", "Order": 4}},
+            "Bus5": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [120, 0.4, -90, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "Bus", "Order": 5}},
+            "Minibus1": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-120, 0.4, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "Minibus", "Order": 1}},
+            "Minibus2": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-60, 0.4, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "Minibus", "Order": 2}},
+            "Minibus3": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [0, 0.4, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "Minibus", "Order": 3}},
+            "Minibus4": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [60, 0.4, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "Minibus", "Order": 4}},
+            "Minibus5": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [120, 0.4, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "Minibus", "Order": 5}},
+            "Trolley1": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-120, 0.4, -90, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "Trolley", "Order": 1}},
+            "Trolley2": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-60, 0.4, -90, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "Trolley", "Order": 2}},
+            "Trolley3": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [0, 0.4, -90, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "Trolley", "Order": 3}},
+            "Trolley4": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [60, 0.4, -90, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "Trolley", "Order": 4}},
+            "Trolley5": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [120, 0.4, -90, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "Trolley", "Order": 5}},
+            "School1": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-95, 0.4, 55, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "School", "Order": 1}},
+            "School2": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-65, 0.4, 55, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "School", "Order": 2}},
+            "School3": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-35, 0.4, 55, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "School", "Order": 3}},
+            "School4": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-10, 0.4, 55, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "School", "Order": 4}},
+            "School5": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [15, 0.4, 55, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "School", "Order": 5}},
+            "School6": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [40, 0.4, 55, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "School", "Order": 6}}
+          },
+          "Stop": {
+            "$className": "Folder",
+            "Tram1": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-60, 1, -33.5, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "Tram", "Order": 1, "Label": "Вокзал"}},
+            "Tram2": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [60, 1, -33.5, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "Tram", "Order": 2, "Label": "Площадь"}},
+            "Bus1": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-60, 1, -81.5, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "Bus", "Order": 1, "Label": "Вокзал"}},
+            "Bus2": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [60, 1, -81.5, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "Bus", "Order": 2, "Label": "Площадь"}},
+            "Minibus1": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-60, 1, 8.5, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "Minibus", "Order": 1, "Label": "Вокзал"}},
+            "Minibus2": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [60, 1, 8.5, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "Minibus", "Order": 2, "Label": "Площадь"}},
+            "Trolley1": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [-60, 1, -81.5, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "Trolley", "Order": 1, "Label": "Вокзал"}},
+            "Trolley2": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [60, 1, -81.5, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Route": "Trolley", "Order": 2, "Label": "Площадь"}}
+          },
+          "PedestrianZone": {
+            "$className": "Folder",
+            "Park": {"$className": "Part", "$properties": {"Anchored": true, "Size": [20, 1, 15], "CFrame": [30, 0.2, -110, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Id": "Park"}}
+          },
+          "MapLabel": {
+            "$className": "Folder",
+            "Square": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [0, 1, 16, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Id": "Square", "Label": "Вокзальная площадь"}}
+          },
+          "Streetlight": {
+            "$className": "Folder",
+            "Lamp": {"$className": "Part", "$properties": {"Anchored": true, "Size": [1, 1, 1], "CFrame": [0, 11, -10, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Transparency": 1, "CanCollide": false, "CanTouch": false, "CanQuery": false}, "$attributes": {"Id": "Lamp"}}
+          }
+        }
+      }
+    },
+    "ServerStorage": {
+      "HandBuiltCityTests": {"$path":"tests/studio/HandBuiltCityTests.luau"},
+      "$className": "ServerStorage",
+      "CreatorStoreTemplates": {
+        "$path": "assets/creator-store/templates.rbxmx"
+      },
+      "UploadedMeshTemplates": {
+        "$path": "assets/uploaded-mesh-templates.rbxmx"
+      },
+      "Interiors": {
+        "$path": "assets/interiors/templates.rbxmx",
+        "Detention": { "$path": "assets/interiors/detention.rbxm" }
+      },
+      "CivicPhoneModels": {
+        "$path": "assets/city-v2/cluster-phone-models.rbxm"
+      },
+      "InteriorArt": {
+        "$className": "Folder",
+        "$ignoreUnknownInstances": true
+      }
+    },
+    "LocalizationService": {
+      "$className": "LocalizationService",
+      "GameText": {
+        "$className": "LocalizationTable",
+        "$properties": {
+          "SourceLocaleId": "ru-ru"
+        }
+      }
+    }
+  },
+  "globIgnorePaths": ["src/server/world/meshes", "src/server/world/meshes/**", "src/server/world/textures", "src/server/world/textures/**", "src/server/world/EditableMeshFallback.luau"]
+}

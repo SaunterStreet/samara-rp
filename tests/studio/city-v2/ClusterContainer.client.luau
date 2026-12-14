@@ -1,0 +1,3 @@
+--!strict
+-- Script container for the existing client modules and their Enabled lifecycle.
+-- ClusterClient starts the selected modules; the production bootstrap is absent.

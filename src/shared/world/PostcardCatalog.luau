@@ -1,0 +1,23 @@
+--!strict
+return table.freeze({
+	{ Id = "Station", Art = "Terminal" },
+	{ Id = "Fountain", Art = "Fountain" },
+	{ Id = "Market", Art = "Market" },
+	{ Id = "Quay", Art = "River" },
+	{ Id = "Bridge", Art = "Bridge" },
+	{ Id = "TramDepot", Art = "Tram" },
+	{ Id = "Well", Art = "Well" },
+	{ Id = "Highrise", Art = "Tower" },
+	{ Id = "Crane", Art = "Crane" },
+	{ Id = "Course", Art = "Track" },
+	{ Id = "Beach", Art = "Beach" },
+	{ Id = "Merchant", Art = "Merchant" },
+	{ Id = "Workshop", Art = "Factory" },
+	{ Id = "Porch", Art = "Porch" },
+	{ Id = "Post", Art = "Post" },
+	{ Id = "Cafe", Art = "Cafe" },
+	{ Id = "Hall", Art = "Hall" },
+	{ Id = "Playground", Art = "Slide" },
+	{ Id = "BusDepot", Art = "Bus" },
+	{ Id = "Courtyard", Art = "Flats" },
+})
